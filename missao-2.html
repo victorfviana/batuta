@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Missão 2 · O pedido em 6 partes · Batuta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="bundle.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <a class="top__name" href="index.html">Batuta</a>
+    <nav class="top__nav" aria-label="Principal"><a href="index.html">Trilha</a><a href="banco.html">Banco de pedidos</a></nav>
+  </header>
+
+  <main>
+    <div class="bt-mission__meta"><span class="bt-mission__num">2</span><span class="bt-mission__mov">Afinar</span><span>20 min · Missão 2 de 8</span></div>
+    <h1 class="display">O pedido em 6 partes</h1>
+    <p class="quote">Do "faz pra mim" ao "me ensina".</p>
+    <p>A resposta da IA tem o tamanho do seu pedido. Pedido de uma linha, resposta para qualquer pessoa. Hoje você escreve um pedido que só serve para você, e compara os dois resultados. Separe uma tarefa ou um assunto de verdade desta semana.</p>
+    <ol>
+      <li>Ver: as 6 partes de um pedido (4 min)</li>
+      <li>Fazer: o mesmo assunto, pedido de dois jeitos (9 min)</li>
+      <li>Conferir: qual resposta serviu mais (3 min)</li>
+      <li>Levar: guardar o pedido, e um teste sem IA (4 min)</li>
+    </ol>
+
+    <!-- VER -->
+    <section class="step" aria-labelledby="h-ver">
+      <div class="step__head"><span class="label">Ver</span><span class="step__time">4 min</span></div>
+      <h2 class="title-1" id="h-ver">As 6 partes de um pedido</h2>
+      <p>Na missão 1 você viu que a IA escreve o que é mais provável. Se você escreve "explica a Revolução Francesa", o mais provável é um texto de enciclopédia, do mesmo jeito para um aluno do 7º ano e para um universitário. As 6 partes dizem a ela quem está pedindo e o que serve.</p>
+      <ol>
+        <li><strong>Contexto.</strong> Quem é você, qual é a matéria, o que já sabe e para que precisa.</li>
+        <li><strong>Tom.</strong> Como ela deve falar com você: professor paciente, colega, revisor exigente.</li>
+        <li><strong>Tarefa.</strong> O que ela deve fazer. E o que ela não deve fazer.</li>
+        <li><strong>Exemplos.</strong> Um modelo do que você quer, quando ajuda. Nem todo pedido precisa.</li>
+        <li><strong>Qualidade.</strong> O que a resposta precisa ter para servir: nível do seu ano, avisar o que precisa ser conferido.</li>
+        <li><strong>Formato.</strong> Como a resposta chega: tamanho, lista, tabela, uma pergunta por vez.</li>
+      </ol>
+      <p>E uma última linha, que vale para quase todo pedido:</p>
+      <p class="quote">"Antes de começar, me faça perguntas, uma por vez."</p>
+      <p>Com ela, a IA para de adivinhar o que falta e pergunta a você.</p>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Um pedido de estudo</h3>
+      <p>A tarefa de um bom pedido de estudo nunca é "faça o meu trabalho". É explicar, dar dica, fazer perguntas ou apontar problemas.</p>
+      <section class="bt-prompt">
+        <div class="bt-prompt__body"><p class="bt-prompt__text"><strong>CONTEXTO:</strong> Sou aluno do 8º ano. Tenho prova de História na sexta sobre a Revolução Francesa. Sei que teve a queda da Bastilha, mas não entendo por que o povo se revoltou.
+<strong>TOM:</strong> Professor paciente, que usa comparações do dia a dia.
+<strong>TAREFA:</strong> Explique as causas da revolução em 3 passos. Depois de cada passo, me faça uma pergunta para ver se entendi. NÃO escreva um resumo pronto para eu copiar.
+<strong>QUALIDADE:</strong> Linguagem do 8º ano. Marque "A CONFERIR" em toda data e em todo número.
+<strong>FORMATO:</strong> Um passo por mensagem, até 5 linhas cada.
+Antes de começar, me faça perguntas, uma por vez.</p></div>
+      </section>
+
+      <fieldset class="choices field">
+        <legend class="field__q">Que parte é cada frase? Pense na resposta e toque para ver.</legend>
+        <label class="choice"><input type="checkbox" data-feedback="fb-a">"Responda em uma tabela de duas colunas."</label>
+        <div class="feedback" id="fb-a" hidden><strong>Formato.</strong> Diz como a resposta chega.</div>
+        <label class="choice"><input type="checkbox" data-feedback="fb-b">"Estou no 1º ano do médio e já resolvi os exercícios 1 a 4."</label>
+        <div class="feedback" id="fb-b" hidden><strong>Contexto.</strong> Diz quem pede e de onde parte.</div>
+        <label class="choice"><input type="checkbox" data-feedback="fb-c">"Não me dê o resultado final, só a próxima dica."</label>
+        <div class="feedback" id="fb-c" hidden><strong>Tarefa.</strong> O que ela não deve fazer também é tarefa. Em pedido de estudo, é a parte mais importante.</div>
+        <label class="choice"><input type="checkbox" data-feedback="fb-d">"Se não tiver certeza de uma fórmula, avise."</label>
+        <div class="feedback" id="fb-d" hidden><strong>Qualidade.</strong> Diz o que a resposta precisa ter para você confiar nela.</div>
+      </fieldset>
+    </section>
+
+    <!-- FAZER -->
+    <section class="step" aria-labelledby="h-fazer">
+      <div class="step__head"><span class="label">Fazer</span><span class="step__time">9 min · com a IA</span></div>
+      <h2 class="title-1" id="h-fazer">O mesmo assunto, pedido de dois jeitos</h2>
+      <div class="field">
+        <label for="m2-assunto">Qual é a matéria e o assunto de hoje?</label>
+        <input type="text" id="m2-assunto" data-key="m2:assunto" placeholder="Ex.: Ciências, cadeia alimentar" autocomplete="off">
+      </div>
+
+      <h3 class="title-3">Jeito 1 · Uma linha</h3>
+      <p>Abra a IA e envie o pedido curto, do jeito que quase todo mundo faz. Guarde a resposta: você vai comparar.</p>
+      <section class="bt-prompt">
+        <div class="bt-prompt__body"><p class="bt-prompt__text" id="p-curto">Explica <mark class="bt-field" data-fill="m2:assunto">[o assunto de hoje]</mark></p></div>
+        <div class="bt-prompt__foot"><button class="bt-btn bt-btn--secondary" type="button" data-copy="p-curto">Copiar pedido</button></div>
+      </section>
+
+      <h3 class="title-3">Jeito 2 · As 6 partes</h3>
+      <p>Agora escreva o seu. Preencha cada parte com a sua situação real; o pedido se monta logo abaixo. Envie em uma <strong>conversa nova</strong>, para a primeira resposta não influenciar a segunda.</p>
+      <div class="note">
+        <p><span class="bt-sigilo bt-sigilo--pode">Pode</span> Assunto, ano, o que você já sabe, enunciado de exercício.</p>
+        <p><span class="bt-sigilo bt-sigilo--nunca">Nunca</span> Seu nome completo, nome da escola, de colega ou de professor.</p>
+      </div>
+      <div class="parts" style="margin-top:var(--space-4)">
+        <div class="field">
+          <label for="m2-contexto">1 · Contexto</label>
+          <textarea id="m2-contexto" data-key="m2:contexto" placeholder="Sou aluno do... Estou estudando... Já sei que... Preciso para..."></textarea>
+          <p class="small">Erro comum: esquecer de dizer o ano e o que você já sabe.</p>
+        </div>
+        <div class="field">
+          <label for="m2-tom">2 · Tom</label>
+          <input type="text" id="m2-tom" data-key="m2:tom" placeholder="Professor paciente, colega, treinador exigente..." autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="m2-tarefa">3 · Tarefa</label>
+          <textarea id="m2-tarefa" data-key="m2:tarefa" placeholder="Explique em passos... Me faça perguntas... NÃO faça..."></textarea>
+          <p class="small">Erro comum: pedir o trabalho pronto. Peça explicação, dica, perguntas de treino ou retorno. E diga o que ela não deve fazer.</p>
+        </div>
+        <div class="field">
+          <label for="m2-exemplos">4 · Exemplos (se ajudar)</label>
+          <textarea id="m2-exemplos" data-key="m2:exemplos" placeholder="Pode ficar em branco. Ex.: uma pergunta no estilo da prova do seu professor."></textarea>
+        </div>
+        <div class="field">
+          <label for="m2-qualidade">5 · Qualidade</label>
+          <textarea id="m2-qualidade" data-key="m2:qualidade" placeholder="Linguagem do meu ano. Marque 'A CONFERIR' em data, número e nome."></textarea>
+          <p class="small">Erro comum: não pedir que ela avise o que precisa ser conferido.</p>
+        </div>
+        <div class="field">
+          <label for="m2-formato">6 · Formato</label>
+          <input type="text" id="m2-formato" data-key="m2:formato" placeholder="Até 6 linhas, lista, um passo por mensagem..." autocomplete="off">
+        </div>
+      </div>
+      <section class="bt-prompt">
+        <div class="bt-prompt__head"><span>Meu pedido em 6 partes</span></div>
+        <div class="bt-prompt__body"><p class="bt-prompt__text" id="p-seis"><strong>CONTEXTO:</strong> <mark class="bt-field" data-fill="m2:contexto">[contexto]</mark>
+<strong>TOM:</strong> <mark class="bt-field" data-fill="m2:tom">[tom]</mark>
+<strong>TAREFA:</strong> <mark class="bt-field" data-fill="m2:tarefa">[tarefa]</mark>
+<strong>EXEMPLOS:</strong> <mark class="bt-field" data-fill="m2:exemplos" data-optional>[sem exemplos]</mark>
+<strong>QUALIDADE:</strong> <mark class="bt-field" data-fill="m2:qualidade">[qualidade]</mark>
+<strong>FORMATO:</strong> <mark class="bt-field" data-fill="m2:formato">[formato]</mark>
+Antes de começar, me faça perguntas, uma por vez.</p></div>
+        <div class="bt-prompt__foot"><button class="bt-btn bt-btn--secondary" type="button" data-copy="p-seis">Copiar pedido</button><button class="bt-btn bt-btn--quiet" type="button" data-save="p-seis" data-save-title="Missão 2 · Meu primeiro pedido em 6 partes">Guardar em Meus pedidos</button></div>
+      </section>
+      <p>Ela deve começar perguntando. Responda às perguntas dela e siga a conversa por alguns minutos.</p>
+      <p class="small">Uma conversa com perguntas e respostas gasta mais do limite de uso do que um pedido solto. É uma das razões da recomendação de plano pago, contratado pelo seu responsável. Sem ele, a missão funciona: se a conversa parar, continue mais tarde.</p>
+    </section>
+
+    <!-- CONFERIR -->
+    <section class="step" aria-labelledby="h-conferir">
+      <div class="step__head"><span class="label">Conferir</span><span class="step__time">3 min</span></div>
+      <h2 class="title-1" id="h-conferir">Qual resposta serviu mais</h2>
+      <fieldset class="choices field">
+        <legend class="field__q">Compare as duas conversas. Qual ajudou mais a aprender o assunto?</legend>
+        <label class="choice"><input type="radio" name="m2-qual" data-key="m2:qual" value="seis" data-feedback="fb-q1">A do pedido em 6 partes</label>
+        <div class="feedback" id="fb-q1" hidden>Anote abaixo o que mudou. É o que você vai repetir nos próximos pedidos.</div>
+        <label class="choice"><input type="radio" name="m2-qual" data-key="m2:qual" value="curto" data-feedback="fb-q2">A do pedido de uma linha</label>
+        <div class="feedback" id="fb-q2" hidden>Acontece, principalmente em assunto muito comum. Releia a sua parte "Tarefa": ela dizia o que você queria de verdade? Ajuste e tente de novo.</div>
+        <label class="choice"><input type="radio" name="m2-qual" data-key="m2:qual" value="igual" data-feedback="fb-q3">Ficaram parecidas</label>
+        <div class="feedback" id="fb-q3" hidden>Veja se o seu "Contexto" dizia o seu ano e o que você já sabe. São os dois dados que mais mudam a resposta.</div>
+      </fieldset>
+      <div class="field">
+        <label for="m2-diferenca">O que foi diferente entre as duas? Conte com as suas palavras.</label>
+        <textarea id="m2-diferenca" data-key="m2:diferenca"></textarea>
+      </div>
+      <p>O pedido bem escrito melhora a resposta, mas não a torna verdadeira. A regra da missão 1 continua valendo.</p>
+      <div class="field">
+        <label for="m2-fato">Um fato da segunda resposta que você conferiu no seu material, e se bateu.</label>
+        <textarea id="m2-fato" data-key="m2:fato"></textarea>
+      </div>
+    </section>
+
+    <!-- LEVAR -->
+    <section class="step" aria-labelledby="h-levar">
+      <div class="step__head"><span class="label">Levar</span><span class="step__time">4 min · feche a IA</span></div>
+      <h2 class="title-1" id="h-levar">A regra de hoje</h2>
+      <p class="quote">Quem pede bem, aprende mais.</p>
+      <ul>
+        <li>Contexto, tom, tarefa, exemplos, qualidade, formato. E a linha final: "me faça perguntas, uma por vez".</li>
+        <li>A tarefa de um pedido de estudo é ensinar você. Nunca é fazer no seu lugar.</li>
+        <li>Se o pedido ficou bom, toque em "Guardar em Meus pedidos". Ele fica no <a href="banco.html">banco</a>, junto com os pedidos prontos de cada matéria.</li>
+      </ul>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Teste sem IA</h3>
+      <p>Feche a aba da IA e não role a página para cima.</p>
+      <div class="field">
+        <label for="m2-t1">1. Escreva de memória as 6 partes do pedido.</label>
+        <textarea id="m2-t1" data-key="m2:t1"></textarea>
+      </div>
+      <fieldset class="choices field">
+        <legend class="field__q">2. "Sou do 9º ano. Faça a minha redação sobre meio ambiente, com 20 linhas." Qual é o problema principal deste pedido?</legend>
+        <label class="choice"><input type="radio" name="m2-t2" data-key="m2:t2" value="formato" data-feedback="t2-a">Falta dizer o formato</label>
+        <div class="feedback" id="t2-a" hidden>O formato está lá: 20 linhas. Olhe para o que ele pede que a IA faça.</div>
+        <label class="choice"><input type="radio" name="m2-t2" data-key="m2:t2" value="tarefa" data-feedback="t2-b">A tarefa pede o trabalho pronto</label>
+        <div class="feedback" id="t2-b" hidden>Isso. O pedido pode ter as 6 partes e continuar ruim para estudar, se a tarefa for "faça por mim".</div>
+        <label class="choice"><input type="radio" name="m2-t2" data-key="m2:t2" value="tom" data-feedback="t2-c">Falta dizer o tom</label>
+        <div class="feedback" id="t2-c" hidden>Falta, mas não é o principal. Olhe para o que ele pede que a IA faça.</div>
+      </fieldset>
+      <div class="field">
+        <label for="m2-t3">3. Reescreva só a tarefa desse pedido, para que a redação continue sendo do aluno.</label>
+        <textarea id="m2-t3" data-key="m2:t3"></textarea>
+        <p class="small">Se travou, tudo bem: releia "Um pedido de estudo" no bloco "Ver" e tente de novo amanhã.</p>
+      </div>
+    </section>
+
+    <section class="bt-stop" aria-labelledby="h-fim">
+      <h2 class="bt-stop__title" id="h-fim">Por hoje é isso.</h2>
+      <p class="bt-stop__text">Você escreveu um pedido em 6 partes e comparou com o pedido de uma linha. Em casa, mostre as duas respostas lado a lado e conte qual serviu mais.</p>
+      <span class="bt-stop__next">Depois vem a missão 3: caça ao erro.</span>
+      <button class="bt-btn bt-btn--primary" type="button" data-done="2" aria-pressed="false">Marcar missão como feita</button>
+      <p class="small" id="feita-msg" hidden>Guardado neste aparelho. <a href="index.html">Voltar para a trilha</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Tudo o que você escreveu fica guardado só neste aparelho. Nada é enviado.</p>
+    <p>O Batuta recomenda fortemente usar a IA em um plano pago, contratado e configurado pelo seu responsável. Não é condição para participar.</p>
+    <p>Protótipo para teste · Batuta, da Usina do Tempo</p>
+  </footer>
+</div>
+<script src="batuta.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Missão 8 · A batuta é sua · Batuta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="bundle.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <a class="top__name" href="index.html">Batuta</a>
+    <nav class="top__nav" aria-label="Principal"><a href="index.html">Trilha</a><a href="banco.html">Banco de pedidos</a></nav>
+  </header>
+
+  <main>
+    <div class="bt-mission__meta"><span class="bt-mission__num">8</span><span class="bt-mission__mov">Reger</span><span>20 min · Missão 8 de 8</span></div>
+    <h1 class="display">A batuta é sua</h1>
+    <p class="quote">Você rege. A IA ensaia com você.</p>
+    <p>Esta é a última missão, e nela não há pedido pronto para copiar. Você escreve o seu pedido-mestre, decide a sua rotina, refaz o desafio da missão 1 e prepara quatro minutos para mostrar em casa o que mudou.</p>
+    <ol>
+      <li>Fazer: o seu pedido-mestre, do zero (7 min)</li>
+      <li>Conferir: três perguntas e um teste de verdade (4 min)</li>
+      <li>Levar: a sua rotina de estudo (3 min)</li>
+      <li>Antes e depois: o desafio da missão 1, sem IA (3 min)</li>
+      <li>Mostrar: quatro minutos em casa (3 min)</li>
+    </ol>
+
+    <!-- FAZER -->
+    <section class="step" aria-labelledby="h-fazer">
+      <div class="step__head"><span class="label">Fazer</span><span class="step__time">7 min · sem IA</span></div>
+      <h2 class="title-1" id="h-fazer">O seu pedido-mestre</h2>
+      <p>O pedido-mestre Batuta, da missão 5, serviu para qualquer aluno. O seu serve para você: a matéria em que você trava, o jeito como você aprende, o que você não quer que a IA faça. Escreva com as suas palavras. Os campos estão em branco de propósito.</p>
+      <div class="parts">
+        <div class="field">
+          <label for="m8-contexto">1 · Contexto</label>
+          <textarea id="m8-contexto" data-key="m8:contexto"></textarea>
+          <p class="small">Quem é você como estudante? Ano, matérias, onde trava, como aprende melhor.</p>
+        </div>
+        <div class="field">
+          <label for="m8-tom">2 · Tom</label>
+          <input type="text" id="m8-tom" data-key="m8:tom" autocomplete="off">
+          <p class="small">Como você quer que ela fale com você?</p>
+        </div>
+        <div class="field">
+          <label for="m8-tarefa">3 · Tarefa</label>
+          <textarea id="m8-tarefa" data-key="m8:tarefa"></textarea>
+          <p class="small">O que ela faz em toda sessão de estudo? E o que ela não faz, nem quando você pedir?</p>
+        </div>
+        <div class="field">
+          <label for="m8-exemplos">4 · Exemplos (se ajudar)</label>
+          <textarea id="m8-exemplos" data-key="m8:exemplos"></textarea>
+          <p class="small">Uma dica que funcionou com você, ou uma pergunta no estilo das suas provas.</p>
+        </div>
+        <div class="field">
+          <label for="m8-qualidade">5 · Qualidade</label>
+          <textarea id="m8-qualidade" data-key="m8:qualidade"></textarea>
+          <p class="small">O que a resposta precisa ter para você confiar? Como ela avisa o que precisa ser conferido?</p>
+        </div>
+        <div class="field">
+          <label for="m8-formato">6 · Formato</label>
+          <input type="text" id="m8-formato" data-key="m8:formato" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="m8-fecho">Última linha</label>
+          <input type="text" id="m8-fecho" data-key="m8:fecho" placeholder="Você decide como a conversa começa." autocomplete="off">
+        </div>
+      </div>
+      <section class="bt-prompt">
+        <div class="bt-prompt__head"><span>Meu pedido-mestre</span></div>
+        <div class="bt-prompt__body"><p class="bt-prompt__text" id="p-meu"><strong>CONTEXTO:</strong> <mark class="bt-field" data-fill="m8:contexto">[contexto]</mark>
+<strong>TOM:</strong> <mark class="bt-field" data-fill="m8:tom">[tom]</mark>
+<strong>TAREFA:</strong> <mark class="bt-field" data-fill="m8:tarefa">[tarefa]</mark>
+<strong>EXEMPLOS:</strong> <mark class="bt-field" data-fill="m8:exemplos" data-optional>[sem exemplos]</mark>
+<strong>QUALIDADE:</strong> <mark class="bt-field" data-fill="m8:qualidade">[qualidade]</mark>
+<strong>FORMATO:</strong> <mark class="bt-field" data-fill="m8:formato">[formato]</mark>
+<mark class="bt-field" data-fill="m8:fecho" data-optional>[última linha]</mark></p></div>
+        <div class="bt-prompt__foot"><button class="bt-btn bt-btn--secondary" type="button" data-copy="p-meu">Copiar pedido</button><button class="bt-btn bt-btn--quiet" type="button" data-save="p-meu" data-save-title="Meu pedido-mestre">Guardar em Meus pedidos</button></div>
+      </section>
+    </section>
+
+    <!-- CONFERIR -->
+    <section class="step" aria-labelledby="h-conferir">
+      <div class="step__head"><span class="label">Conferir</span><span class="step__time">4 min · com a IA</span></div>
+      <h2 class="title-1" id="h-conferir">Três perguntas e um teste</h2>
+      <fieldset class="choices field">
+        <legend class="field__q">Releia o seu pedido-mestre. Marque o que ele já faz.</legend>
+        <label class="choice"><input type="checkbox" data-key="m8:check" value="tentativa">Pede a minha tentativa antes da ajuda</label>
+        <label class="choice"><input type="checkbox" data-key="m8:check" value="pronto">Impede a IA de entregar o trabalho pronto</label>
+        <label class="choice"><input type="checkbox" data-key="m8:check" value="sem-tela">Termina com algo que eu faço sem a tela</label>
+      </fieldset>
+      <p>O que ficou sem marcar, volte e acrescente. Depois envie o pedido-mestre à IA, em uma conversa nova, e estude com ele por três minutos uma tarefa de verdade.</p>
+      <div class="field">
+        <label for="m8-teste">Funcionou como você queria? O que você mudou depois de testar?</label>
+        <textarea id="m8-teste" data-key="m8:teste"></textarea>
+        <p class="small">Um pedido-mestre nunca fica pronto. Quando mudar de ano ou de matéria, ajuste. Depois de mudar, toque de novo em "Guardar em Meus pedidos".</p>
+      </div>
+    </section>
+
+    <!-- LEVAR -->
+    <section class="step" aria-labelledby="h-levar">
+      <div class="step__head"><span class="label">Levar</span><span class="step__time">3 min</span></div>
+      <h2 class="title-1" id="h-levar">A sua rotina de estudo</h2>
+      <p>Quatro decisões, para a semana que vem. Seja realista: rotina boa é a que você cumpre.</p>
+      <div class="field">
+        <label for="m8-r1">Quando eu estudo (dias e horários)</label>
+        <textarea id="m8-r1" data-key="m8:r-quando"></textarea>
+      </div>
+      <div class="field">
+        <label for="m8-r2">Quando eu uso a IA, e para quê</label>
+        <textarea id="m8-r2" data-key="m8:r-uso" placeholder="Ex.: depois de tentar os exercícios, para dica; na véspera da prova, para perguntas do meu resumo"></textarea>
+      </div>
+      <div class="field">
+        <label for="m8-r3">Quando eu não uso</label>
+        <textarea id="m8-r3" data-key="m8:r-nao" placeholder="Ex.: na primeira tentativa; quando o professor disse que é sem IA; para escrever a redação"></textarea>
+      </div>
+      <div class="field">
+        <label for="m8-r4">Como eu me testo sem a tela, no fim de cada sessão</label>
+        <textarea id="m8-r4" data-key="m8:r-teste"></textarea>
+      </div>
+      <p class="small">Para encaixar provas e trabalhos nos seus horários, o <a href="banco.html#Todas">banco</a> tem o pedido "Planejar a semana".</p>
+    </section>
+
+    <!-- ANTES E DEPOIS -->
+    <section class="step" aria-labelledby="h-depois">
+      <div class="step__head"><span class="label">Antes e depois</span><span class="step__time">3 min · sem IA</span></div>
+      <h2 class="title-1" id="h-depois">O desafio da missão 1, de novo</h2>
+      <p>Na missão 1, você escreveu o que sabia sobre um assunto, sem consultar nada. Era este:</p>
+      <p class="kept" data-show="m1:materia">A resposta da missão 1 não está neste aparelho. Escolha um assunto que você estudou nas últimas semanas.</p>
+      <div class="field" style="margin-top:var(--space-4)">
+        <label for="m8-depois">Sem consultar nada: o que você sabe hoje sobre esse assunto?</label>
+        <textarea id="m8-depois" data-key="m8:depois"></textarea>
+      </div>
+      <p>O que você escreveu na missão 1:</p>
+      <p class="kept" data-show="m1:antes">Nada guardado neste aparelho.</p>
+      <div class="field" style="margin-top:var(--space-4)">
+        <label for="m8-compara">Compare os dois. O que mudou?</label>
+        <textarea id="m8-compara" data-key="m8:compara"></textarea>
+        <p class="small">Isto não vale nota. Se mudou pouco, é porque as missões usaram outros assuntos, e a comparação que mais interessa é a próxima.</p>
+      </div>
+      <fieldset class="choices field">
+        <legend class="field__q">Como você usa IA para estudar hoje? Marque todas que valem.</legend>
+        <label class="choice"><input type="checkbox" data-key="m8:uso" value="nao-uso">Não uso</label>
+        <label class="choice"><input type="checkbox" data-key="m8:uso" value="resposta">Peço a resposta do exercício</label>
+        <label class="choice"><input type="checkbox" data-key="m8:uso" value="explicacao">Peço para explicar o que não entendi</label>
+        <label class="choice"><input type="checkbox" data-key="m8:uso" value="dica">Tento antes e peço dica</label>
+        <label class="choice"><input type="checkbox" data-key="m8:uso" value="treino">Peço perguntas para treinar</label>
+        <label class="choice"><input type="checkbox" data-key="m8:uso" value="retorno">Peço retorno sobre um texto meu</label>
+        <label class="choice"><input type="checkbox" data-key="m8:uso" value="confiro">Confiro na fonte o que ela diz</label>
+      </fieldset>
+      <div class="field">
+        <label for="m8-uso-livre">O que mudou no seu jeito de usar a IA nestas oito missões? Seja sincero, inclusive sobre o que não mudou.</label>
+        <textarea id="m8-uso-livre" data-key="m8:uso-livre"></textarea>
+      </div>
+    </section>
+
+    <!-- MOSTRAR -->
+    <section class="step" aria-labelledby="h-mostrar">
+      <div class="step__head"><span class="label">Mostrar</span><span class="step__time">3 min para preparar · 4 para apresentar</span></div>
+      <h2 class="title-1" id="h-mostrar">Quatro minutos em casa</h2>
+      <p>Combine um horário com a sua família nesta semana. Você apresenta, de pé, com o celular ou o caderno na mão. São cinco partes, menos de um minuto cada. Escreva uma frase para cada uma.</p>
+      <div class="field">
+        <label for="m8-a1">1. A tarefa: uma tarefa de verdade da escola em que você usou o que aprendeu.</label>
+        <textarea id="m8-a1" data-key="m8:a-tarefa"></textarea>
+      </div>
+      <div class="field">
+        <label for="m8-a2">2. O antes: como você faria essa tarefa oito semanas atrás.</label>
+        <textarea id="m8-a2" data-key="m8:a-antes"></textarea>
+      </div>
+      <div class="field">
+        <label for="m8-a3">3. O depois: como você fez agora. Mostre o pedido que usou.</label>
+        <textarea id="m8-a3" data-key="m8:a-depois"></textarea>
+      </div>
+      <div class="field">
+        <label for="m8-a4">4. O erro que você pegou: o melhor erro da IA nestas semanas, e como descobriu.</label>
+        <textarea id="m8-a4" data-key="m8:a-erro"></textarea>
+        <p class="small">O que você anotou na missão 3:</p>
+        <p class="kept" data-show="m3:erro">Nada guardado neste aparelho.</p>
+        <p class="small">E na missão 4:</p>
+        <p class="kept" data-show="m4:achado">Nada guardado neste aparelho.</p>
+      </div>
+      <div class="field">
+        <label for="m8-a5">5. O que fica: uma regra sua para estudar com IA daqui para a frente.</label>
+        <textarea id="m8-a5" data-key="m8:a-fica"></textarea>
+      </div>
+      <p>No fim, peça uma pergunta a cada pessoa. Responder sem a tela é o seu último teste sem IA.</p>
+    </section>
+
+    <section class="bt-stop" aria-labelledby="h-fim">
+      <h2 class="bt-stop__title" id="h-fim">A batuta é sua.</h2>
+      <p class="bt-stop__text">Você tem o seu pedido-mestre, a sua rotina e um erro da IA para contar. O Batuta termina aqui; o banco de pedidos e os seus pedidos guardados continuam com você.</p>
+      <span class="bt-stop__next">A IA faz a lição. Quem faz a prova é você.</span>
+      <button class="bt-btn bt-btn--primary" type="button" data-done="8" aria-pressed="false">Marcar missão como feita</button>
+      <p class="small" id="feita-msg" hidden>Guardado neste aparelho. <a href="index.html">Voltar para a trilha</a> · <a href="banco.html">Abrir o banco</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Tudo o que você escreveu fica guardado só neste aparelho. Nada é enviado.</p>
+    <p>O Batuta recomenda fortemente usar a IA em um plano pago, contratado e configurado pelo seu responsável. Não é condição para participar.</p>
+    <p>Protótipo para teste · Batuta, da Usina do Tempo</p>
+  </footer>
+</div>
+<script src="batuta.js"></script>
+</body>
+</html>

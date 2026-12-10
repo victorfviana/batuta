@@ -64,11 +64,18 @@
     show();
   });
 
+  /* Texto de um pedido montado na página: a linha de um campo opcional vazio não entra. */
+  function textOf(el) {
+    var c = el.cloneNode(true);
+    $$('mark[data-optional]', c).forEach(function (m) { if (m.textContent === m.getAttribute('data-empty')) m.textContent = '\u0000'; });
+    return c.textContent.split('\n').filter(function (l) { return l.indexOf('\u0000') < 0; }).join('\n').trim();
+  }
+
   /* Pedidos simples da missão: troca os campos e copia. */
   $$('[data-copy]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var src = document.getElementById(btn.getAttribute('data-copy'));
-      if (src) copy(src.innerText.trim(), btn);
+      if (src) copy(textOf(src), btn);
     });
   });
 
@@ -82,13 +89,76 @@
     btn.addEventListener('click', function () { set(k, new Date().toISOString().slice(0, 10)); paint(); });
     paint();
   });
-  $$('[data-mission]').forEach(function (card) {
-    var n = card.getAttribute('data-mission');
+  /* Trilha: a primeira missão não feita é a da vez. */
+  var cards = $$('[data-mission]'), next = 0;
+  cards.forEach(function (card) {
+    var n = +card.getAttribute('data-mission');
+    var st = $('.bt-mission__state', card), b = $('.bt-btn', card);
+    card.classList.remove('is-current');
     if (get('feita:' + n)) {
-      card.classList.remove('is-current'); card.classList.add('is-done');
-      var st = $('.bt-mission__state', card); if (st) st.textContent = 'Feita';
-      var b = $('.bt-btn', card); if (b) { b.className = 'bt-btn bt-btn--secondary'; b.textContent = 'Ver de novo'; }
+      card.classList.add('is-done');
+      if (st) st.textContent = 'Feita';
+      if (b) { b.className = 'bt-btn bt-btn--secondary'; b.textContent = 'Ver de novo'; }
+    } else if (!next) {
+      next = n; card.classList.add('is-current');
+      if (st) st.textContent = 'Missão da vez';
+      if (b) { b.className = 'bt-btn bt-btn--primary'; b.textContent = 'Começar a missão'; }
+    } else {
+      if (st) st.textContent = 'A fazer';
+      if (b) { b.className = 'bt-btn bt-btn--quiet'; b.textContent = 'Abrir'; }
     }
+  });
+  if (cards.length) {
+    var mov = next ? Math.ceil(next / 2) : 5;
+    $$('.bt-map__step').forEach(function (s, i) {
+      var note = $('.bt-map__note', s), what = note ? note.getAttribute('data-what') : '';
+      s.classList.toggle('is-current', i + 1 === mov);
+      s.classList.toggle('is-done', i + 1 < mov);
+      if (note) note.textContent = (i + 1 < mov ? 'Feito' : i + 1 === mov ? 'Você está aqui' : 'A fazer') + ' · ' + what;
+    });
+  }
+
+  /* Campos que entram no texto de um pedido: <mark data-fill="chave">[o que falta]</mark>. */
+  var marks = $$('mark[data-fill]');
+  function paintMarks() {
+    marks.forEach(function (m) {
+      if (!m.hasAttribute('data-empty')) m.setAttribute('data-empty', m.textContent);
+      var v = (get(m.getAttribute('data-fill')) || '').trim();
+      m.textContent = v || m.getAttribute('data-empty');
+    });
+  }
+  if (marks.length) {
+    paintMarks();
+    document.addEventListener('input', function () { setTimeout(paintMarks, 0); });
+  }
+
+  /* Mostra uma resposta guardada em outra missão. */
+  $$('[data-show]').forEach(function (el) {
+    var v = (get(el.getAttribute('data-show')) || '').trim();
+    if (v) el.textContent = v;
+  });
+
+  /* Situações: qualquer escolha dentro do grupo mostra o comentário. */
+  $$('[data-reveal]').forEach(function (group) {
+    var box = document.getElementById(group.getAttribute('data-reveal'));
+    var show = function () { if (box) box.hidden = !$$('input', group).some(function (i) { return i.checked; }); };
+    group.addEventListener('change', show);
+    show();
+  });
+
+  /* Guarda um pedido da missão em "Meus pedidos". */
+  $$('[data-save]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.getAttribute('data-save'));
+      if (!el) return;
+      var all = [];
+      try { all = JSON.parse(get('meus-pedidos') || '[]'); } catch (e) { all = []; }
+      var title = btn.getAttribute('data-save-title') || 'Meu pedido';
+      all = all.filter(function (s) { return s.title !== title; });
+      all.unshift({ title: title, text: textOf(el) });
+      set('meus-pedidos', JSON.stringify(all));
+      var old = btn.textContent; btn.textContent = 'Guardado'; setTimeout(function () { btn.textContent = old; }, 1600);
+    });
   });
 
   /* Apagar tudo. */

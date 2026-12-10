@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Missão 7 · Meu, da IA ou dos dois? · Batuta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="bundle.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <a class="top__name" href="index.html">Batuta</a>
+    <nav class="top__nav" aria-label="Principal"><a href="index.html">Trilha</a><a href="banco.html">Banco de pedidos</a></nav>
+  </header>
+
+  <main>
+    <div class="bt-mission__meta"><span class="bt-mission__num">7</span><span class="bt-mission__mov">Reger</span><span>15 min · Missão 7 de 8</span></div>
+    <h1 class="display">Meu, da IA ou dos dois?</h1>
+    <p class="quote">Seu nome está no trabalho. A responsabilidade também.</p>
+    <p>Até aqui você aprendeu a usar bem. Hoje você decide quando usar, quando não usar e como contar que usou. Não há lista pronta de certo e errado: há três perguntas, e quem responde é você. Pense em um trabalho ou uma tarefa que você entrega nesta semana.</p>
+    <ol>
+      <li>Ver: três perguntas antes de usar (3 min)</li>
+      <li>Fazer: seis situações e o que pode ser colado (6 min)</li>
+      <li>Conferir: a regra do seu professor e a sua declaração (4 min)</li>
+      <li>Levar: a regra de hoje, e um teste sem IA (2 min)</li>
+    </ol>
+
+    <!-- VER -->
+    <section class="step" aria-labelledby="h-ver">
+      <div class="step__head"><span class="label">Ver</span><span class="step__time">3 min</span></div>
+      <h2 class="title-1" id="h-ver">Três perguntas antes de usar</h2>
+      <ol>
+        <li><strong>Qual é a regra do professor para esta tarefa?</strong> Se ele disse "sem IA", é sem IA. Se disse como pode, é daquele jeito. Se não disse nada, pergunte. A regra dele vale mais do que qualquer coisa escrita aqui.</li>
+        <li><strong>O que a tarefa quer que eu aprenda?</strong> Uma redação existe para você aprender a escrever. Se a IA escreve, a tarefa foi entregue e o treino não aconteceu. Se a IA explica o tema e você escreve, o treino aconteceu.</li>
+        <li><strong>Eu consigo contar como fiz?</strong> Se você teria vergonha de explicar ao professor como a IA entrou no trabalho, a resposta já está dada.</li>
+      </ol>
+      <p>Usar IA para estudar não é colar. Entregar como seu o que a IA fez, é.</p>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">O que pode ser colado na IA</h3>
+      <p>O que você escreve numa conversa com a IA sai do seu aparelho. Antes de colar, pense em quem aparece.</p>
+      <div class="note">
+        <p><span class="bt-sigilo bt-sigilo--pode">Pode</span> Seu rascunho, enunciado de exercício, trecho do livro.</p>
+        <p><span class="bt-sigilo bt-sigilo--cuidado">Cuidado</span> Texto com nome de colega ou de professor: só depois de tirar os nomes.</p>
+        <p><span class="bt-sigilo bt-sigilo--nunca">Nunca</span> Foto de alguém, print de conversa, endereço, telefone, documento, assunto de saúde, senha.</p>
+      </div>
+      <p style="margin-top:var(--space-4)">Na dúvida, é "nunca". A foto e a conversa do seu colega são dele: não cabe a você entregá-las.</p>
+    </section>
+
+    <!-- FAZER -->
+    <section class="step" aria-labelledby="h-fazer">
+      <div class="step__head"><span class="label">Fazer</span><span class="step__time">6 min · sem IA</span></div>
+      <h2 class="title-1" id="h-fazer">Seis situações</h2>
+      <p>Decida cada uma antes de ler o comentário. Em algumas, gente séria discorda: o que vale é o motivo.</p>
+
+      <fieldset class="choices field" data-reveal="s1">
+        <legend class="field__q">1. Você não entendeu a matéria e pede à IA que explique de outro jeito.</legend>
+        <label class="choice"><input type="radio" name="m7-s1" data-key="m7:s1" value="pode">Pode</label>
+        <label class="choice"><input type="radio" name="m7-s1" data-key="m7:s1" value="depende">Depende</label>
+        <label class="choice"><input type="radio" name="m7-s1" data-key="m7:s1" value="nao">Não pode</label>
+        <div class="feedback" id="s1" hidden><strong>Pode.</strong> É estudo, como perguntar a um colega ou ver uma videoaula. O que você escrever depois é seu. Confira os fatos.</div>
+      </fieldset>
+      <fieldset class="choices field" data-reveal="s2">
+        <legend class="field__q">2. Você pede à IA a redação pronta e entrega com o seu nome.</legend>
+        <label class="choice"><input type="radio" name="m7-s2" data-key="m7:s2" value="pode">Pode</label>
+        <label class="choice"><input type="radio" name="m7-s2" data-key="m7:s2" value="depende">Depende</label>
+        <label class="choice"><input type="radio" name="m7-s2" data-key="m7:s2" value="nao">Não pode</label>
+        <div class="feedback" id="s2" hidden><strong>Não pode.</strong> Você apresenta como seu um texto que não escreveu, e ainda perde o treino. Mudar algumas palavras não muda isso.</div>
+      </fieldset>
+      <fieldset class="choices field" data-reveal="s3">
+        <legend class="field__q">3. Você escreve o rascunho, pede à IA que aponte os problemas e reescreve sozinho.</legend>
+        <label class="choice"><input type="radio" name="m7-s3" data-key="m7:s3" value="pode">Pode</label>
+        <label class="choice"><input type="radio" name="m7-s3" data-key="m7:s3" value="depende">Depende</label>
+        <label class="choice"><input type="radio" name="m7-s3" data-key="m7:s3" value="nao">Não pode</label>
+        <div class="feedback" id="s3" hidden><strong>Depende da regra do professor.</strong> O texto é seu e o treino aconteceu. Mesmo assim, em avaliação, há professor que quer o texto sem nenhuma ajuda. Pergunte, e declare o uso.</div>
+      </fieldset>
+      <fieldset class="choices field" data-reveal="s4">
+        <legend class="field__q">4. O professor disse "esta lista é sem IA". Você trava no exercício 3 e pede só uma dica.</legend>
+        <label class="choice"><input type="radio" name="m7-s4" data-key="m7:s4" value="pode">Pode</label>
+        <label class="choice"><input type="radio" name="m7-s4" data-key="m7:s4" value="depende">Depende</label>
+        <label class="choice"><input type="radio" name="m7-s4" data-key="m7:s4" value="nao">Não pode</label>
+        <div class="feedback" id="s4" hidden><strong>Não pode.</strong> "Só uma dica" continua sendo IA. A regra dele vale. Leve a dúvida para a aula: ele quer saber onde a turma trava.</div>
+      </fieldset>
+      <fieldset class="choices field" data-reveal="s5">
+        <legend class="field__q">5. Trabalho em grupo: um colega manda a parte dele, que parece ter saído inteira da IA.</legend>
+        <label class="choice"><input type="radio" name="m7-s5" data-key="m7:s5" value="entrego">Entrego assim mesmo</label>
+        <label class="choice"><input type="radio" name="m7-s5" data-key="m7:s5" value="converso">Converso com o colega</label>
+        <label class="choice"><input type="radio" name="m7-s5" data-key="m7:s5" value="refaco">Refaço a parte dele sozinho</label>
+        <div class="feedback" id="s5" hidden><strong>Converse.</strong> Seu nome também está no trabalho, e você responde pelo trabalho inteiro. Você não sabe se saiu da IA: pergunte como ele fez e confiram juntos os fatos daquela parte, com as quatro perguntas da missão 4. Refazer calado resolve a nota e não resolve o grupo.</div>
+      </fieldset>
+      <fieldset class="choices field" data-reveal="s6">
+        <legend class="field__q">6. Você cola na IA o print do grupo da turma, para ela resumir o que combinaram sobre o trabalho.</legend>
+        <label class="choice"><input type="radio" name="m7-s6" data-key="m7:s6" value="pode">Pode</label>
+        <label class="choice"><input type="radio" name="m7-s6" data-key="m7:s6" value="depende">Depende</label>
+        <label class="choice"><input type="radio" name="m7-s6" data-key="m7:s6" value="nao">Não pode</label>
+        <div class="feedback" id="s6" hidden><strong>Não pode.</strong> <span class="bt-sigilo bt-sigilo--nunca">Nunca</span> O print tem nome, foto e fala dos seus colegas, e eles não autorizaram. Escreva você, sem nomes, o que foi combinado, e use isso.</div>
+      </fieldset>
+      <div class="field">
+        <label for="m7-discordo">Discordou de algum comentário? Qual, e por quê?</label>
+        <textarea id="m7-discordo" data-key="m7:discordo"></textarea>
+      </div>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Verde, amarelo ou vermelho?</h3>
+      <fieldset class="choices field">
+        <legend class="field__q">Pense na cor antes de tocar.</legend>
+        <label class="choice"><input type="checkbox" data-feedback="g1">O enunciado de uma questão da apostila</label>
+        <div class="feedback" id="g1" hidden><span class="bt-sigilo bt-sigilo--pode">Pode</span> Não fala de ninguém.</div>
+        <label class="choice"><input type="checkbox" data-feedback="g2">O relatório do grupo, com o nome dos cinco integrantes</label>
+        <div class="feedback" id="g2" hidden><span class="bt-sigilo bt-sigilo--cuidado">Cuidado</span> Tire os nomes antes de colar. O conteúdo pode ir.</div>
+        <label class="choice"><input type="checkbox" data-feedback="g3">Uma foto da turma na feira de ciências</label>
+        <div class="feedback" id="g3" hidden><span class="bt-sigilo bt-sigilo--nunca">Nunca</span> Rosto de outras pessoas.</div>
+        <label class="choice"><input type="checkbox" data-feedback="g4">O seu boletim, para a IA montar um plano de estudo</label>
+        <div class="feedback" id="g4" hidden><span class="bt-sigilo bt-sigilo--nunca">Nunca</span> É documento, com seu nome completo e o da escola. Escreva você: "estou com dificuldade em Química e Física". É o que ela precisa saber.</div>
+        <label class="choice"><input type="checkbox" data-feedback="g5">Um desabafo sobre um problema de saúde seu ou de alguém da família</label>
+        <div class="feedback" id="g5" hidden><span class="bt-sigilo bt-sigilo--nunca">Nunca</span> Assunto de saúde não vai para a IA. Converse com um adulto em quem você confia.</div>
+      </fieldset>
+    </section>
+
+    <!-- CONFERIR -->
+    <section class="step" aria-labelledby="h-conferir">
+      <div class="step__head"><span class="label">Conferir</span><span class="step__time">4 min</span></div>
+      <h2 class="title-1" id="h-conferir">A regra do professor e a sua declaração</h2>
+      <p>Aqui a fonte é uma pessoa. Nesta semana, pergunte a um professor: "Qual é a sua regra sobre IA nas tarefas e nos trabalhos da sua matéria?"</p>
+      <div class="field">
+        <label for="m7-prof">A que matéria você vai perguntar? Depois, anote aqui o que ouviu.</label>
+        <textarea id="m7-prof" data-key="m7:prof"></textarea>
+        <p class="small">Não escreva o nome do professor, só a matéria.</p>
+      </div>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">A declaração de uso</h3>
+      <p>Quando a IA entra num trabalho, conte como. São três linhas no fim do trabalho. Declarar mostra que você sabe o que fez e protege você de uma suspeita injusta. Se o professor tem um modelo próprio, use o dele.</p>
+      <div class="parts">
+        <div class="field">
+          <label for="m7-d1">Em qual tarefa desta semana você usou ou vai usar IA?</label>
+          <input type="text" id="m7-d1" data-key="m7:d-tarefa" placeholder="Ex.: trabalho de Geografia sobre biomas" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="m7-d2">Para que você usou a IA?</label>
+          <textarea id="m7-d2" data-key="m7:d-uso" placeholder="Ex.: para entender a diferença entre cerrado e caatinga e para apontar problemas no meu rascunho"></textarea>
+        </div>
+        <div class="field">
+          <label for="m7-d3">O que é só seu?</label>
+          <textarea id="m7-d3" data-key="m7:d-meu" placeholder="Ex.: a pesquisa no livro, o texto final e as conclusões"></textarea>
+        </div>
+        <div class="field">
+          <label for="m7-d4">O que você conferiu, e onde?</label>
+          <textarea id="m7-d4" data-key="m7:d-conferi" placeholder="Ex.: as áreas dos biomas, no livro, páginas 84 a 87"></textarea>
+        </div>
+      </div>
+      <section class="bt-prompt">
+        <div class="bt-prompt__head"><span>Minha declaração de uso de IA</span></div>
+        <div class="bt-prompt__body"><p class="bt-prompt__text" id="p-decl">Uso de IA neste trabalho (<mark class="bt-field" data-fill="m7:d-tarefa">[tarefa]</mark>):
+Usei uma ferramenta de IA <mark class="bt-field" data-fill="m7:d-uso">[para quê]</mark>.
+É de minha autoria: <mark class="bt-field" data-fill="m7:d-meu">[o que é só seu]</mark>.
+Conferi <mark class="bt-field" data-fill="m7:d-conferi">[o que e onde]</mark>.</p></div>
+        <div class="bt-prompt__foot"><button class="bt-btn bt-btn--secondary" type="button" data-copy="p-decl">Copiar declaração</button></div>
+      </section>
+      <p class="small">Se você não usou IA em nenhuma tarefa desta semana, escreva a declaração de um uso das missões anteriores, como treino.</p>
+    </section>
+
+    <!-- LEVAR -->
+    <section class="step" aria-labelledby="h-levar">
+      <div class="step__head"><span class="label">Levar</span><span class="step__time">2 min</span></div>
+      <h2 class="title-1" id="h-levar">A regra de hoje</h2>
+      <p class="quote">Se eu não consigo contar como fiz, não devo fazer assim.</p>
+      <ul>
+        <li>A regra do professor vem primeiro.</li>
+        <li>A IA pode ajudar você a aprender. Não pode ser você.</li>
+        <li>Usou, declarou.</li>
+        <li>O que é de outra pessoa não vai para a IA. Na dúvida, é "nunca".</li>
+      </ul>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Teste sem IA</h3>
+      <div class="field">
+        <label for="m7-t1">1. Escreva de memória as três perguntas para fazer antes de usar IA numa tarefa.</label>
+        <textarea id="m7-t1" data-key="m7:t1"></textarea>
+      </div>
+      <fieldset class="choices field">
+        <legend class="field__q">2. O professor não disse nada sobre IA no trabalho. O que fazer?</legend>
+        <label class="choice"><input type="radio" name="m7-t2" data-key="m7:t2" value="pode" data-feedback="t2-a">Se ele não proibiu, pode tudo</label>
+        <div class="feedback" id="t2-a" hidden>Não. Silêncio não é autorização. Pergunte, e use só do jeito que você conseguiria contar a ele.</div>
+        <label class="choice"><input type="radio" name="m7-t2" data-key="m7:t2" value="pergunto" data-feedback="t2-b">Pergunto a ele e declaro o que usei</label>
+        <div class="feedback" id="t2-b" hidden>Isso. Perguntar leva um minuto e resolve a dúvida para a turma inteira.</div>
+        <label class="choice"><input type="radio" name="m7-t2" data-key="m7:t2" value="escondo" data-feedback="t2-c">Uso e não comento</label>
+        <div class="feedback" id="t2-c" hidden>Volte à terceira pergunta: você consegue contar como fez? Se a ideia é não comentar, a resposta já está dada.</div>
+      </fieldset>
+      <div class="field">
+        <label for="m7-t3">3. Uma situação sua, que não estava nas seis: como você decidiria?</label>
+        <textarea id="m7-t3" data-key="m7:t3"></textarea>
+      </div>
+    </section>
+
+    <section class="bt-stop" aria-labelledby="h-fim">
+      <h2 class="bt-stop__title" id="h-fim">Por hoje é isso.</h2>
+      <p class="bt-stop__text">Você decidiu seis situações e escreveu uma declaração de uso. Em casa, conte a situação 5, a do trabalho em grupo, e pergunte o que cada um faria.</p>
+      <span class="bt-stop__next">Depois vem a missão 8, a última: a batuta é sua.</span>
+      <button class="bt-btn bt-btn--primary" type="button" data-done="7" aria-pressed="false">Marcar missão como feita</button>
+      <p class="small" id="feita-msg" hidden>Guardado neste aparelho. <a href="index.html">Voltar para a trilha</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Tudo o que você escreveu fica guardado só neste aparelho. Nada é enviado.</p>
+    <p>O Batuta recomenda fortemente usar a IA em um plano pago, contratado e configurado pelo seu responsável. Não é condição para participar.</p>
+    <p>Protótipo para teste · Batuta, da Usina do Tempo</p>
+  </footer>
+</div>
+<script src="batuta.js"></script>
+</body>
+</html>

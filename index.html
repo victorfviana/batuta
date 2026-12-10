@@ -29,10 +29,10 @@
     <section class="section" aria-labelledby="h-mapa">
       <h2 class="title-2" id="h-mapa">Os quatro movimentos</h2>
       <ol class="bt-map" aria-label="Os quatro movimentos">
-        <li class="bt-map__step is-current"><span class="bt-map__disc">1</span><span class="bt-map__name">Afinar</span><span class="bt-map__note">Você está aqui · pedir bem</span></li>
-        <li class="bt-map__step"><span class="bt-map__disc">2</span><span class="bt-map__name">Desconfiar</span><span class="bt-map__note">A fazer · achar o erro</span></li>
-        <li class="bt-map__step"><span class="bt-map__disc">3</span><span class="bt-map__name">Ensaiar</span><span class="bt-map__note">A fazer · estudar com a IA</span></li>
-        <li class="bt-map__step"><span class="bt-map__disc">4</span><span class="bt-map__name">Reger</span><span class="bt-map__note">Fim · a batuta é sua</span></li>
+        <li class="bt-map__step is-current"><span class="bt-map__disc">1</span><span class="bt-map__name">Afinar</span><span class="bt-map__note" data-what="pedir bem">Você está aqui · pedir bem</span></li>
+        <li class="bt-map__step"><span class="bt-map__disc">2</span><span class="bt-map__name">Desconfiar</span><span class="bt-map__note" data-what="achar o erro">A fazer · achar o erro</span></li>
+        <li class="bt-map__step"><span class="bt-map__disc">3</span><span class="bt-map__name">Ensaiar</span><span class="bt-map__note" data-what="estudar com a IA">A fazer · estudar com a IA</span></li>
+        <li class="bt-map__step"><span class="bt-map__disc">4</span><span class="bt-map__name">Reger</span><span class="bt-map__note" data-what="a batuta é sua">A fazer · a batuta é sua</span></li>
       </ol>
     </section>
 
@@ -46,47 +46,54 @@
           <span class="bt-mission__state">Missão da semana</span>
           <a class="bt-btn bt-btn--primary" href="missao-1.html">Começar a missão</a>
         </article>
-        <article class="bt-mission">
+        <article class="bt-mission" data-mission="2">
           <div class="bt-mission__meta"><span class="bt-mission__num">2</span><span class="bt-mission__mov">Afinar</span><span>20 min</span></div>
           <h3 class="bt-mission__title">O pedido em 6 partes</h3>
           <p class="bt-mission__text">Do "faz pra mim" ao pedido que dá resultado.</p>
           <span class="bt-mission__state">A fazer</span>
+          <a class="bt-btn bt-btn--quiet" href="missao-2.html">Abrir</a>
         </article>
-        <article class="bt-mission">
+        <article class="bt-mission" data-mission="3">
           <div class="bt-mission__meta"><span class="bt-mission__num">3</span><span class="bt-mission__mov">Desconfiar</span><span>15 min</span></div>
           <h3 class="bt-mission__title">Caça ao erro</h3>
           <p class="bt-mission__text">Texto que parece certo e não está.</p>
           <span class="bt-mission__state">A fazer</span>
+          <a class="bt-btn bt-btn--quiet" href="missao-3.html">Abrir</a>
         </article>
-        <article class="bt-mission">
+        <article class="bt-mission" data-mission="4">
           <div class="bt-mission__meta"><span class="bt-mission__num">4</span><span class="bt-mission__mov">Desconfiar</span><span>20 min</span></div>
           <h3 class="bt-mission__title">Conferir na fonte</h3>
           <p class="bt-mission__text">Quatro perguntas na matéria da semana.</p>
           <span class="bt-mission__state">A fazer</span>
+          <a class="bt-btn bt-btn--quiet" href="missao-4.html">Abrir</a>
         </article>
-        <article class="bt-mission">
+        <article class="bt-mission" data-mission="5">
           <div class="bt-mission__meta"><span class="bt-mission__num">5</span><span class="bt-mission__mov">Ensaiar</span><span>20 min</span></div>
           <h3 class="bt-mission__title">Tenta primeiro, pede a dica depois</h3>
           <p class="bt-mission__text">A IA que dá a dica e nunca a resposta.</p>
           <span class="bt-mission__state">A fazer</span>
+          <a class="bt-btn bt-btn--quiet" href="missao-5.html">Abrir</a>
         </article>
-        <article class="bt-mission">
+        <article class="bt-mission" data-mission="6">
           <div class="bt-mission__meta"><span class="bt-mission__num">6</span><span class="bt-mission__mov">Ensaiar</span><span>20 min</span></div>
           <h3 class="bt-mission__title">Treino para a prova</h3>
           <p class="bt-mission__text">Perguntas feitas do seu próprio material.</p>
           <span class="bt-mission__state">A fazer</span>
+          <a class="bt-btn bt-btn--quiet" href="missao-6.html">Abrir</a>
         </article>
-        <article class="bt-mission">
+        <article class="bt-mission" data-mission="7">
           <div class="bt-mission__meta"><span class="bt-mission__num">7</span><span class="bt-mission__mov">Reger</span><span>15 min</span></div>
           <h3 class="bt-mission__title">Meu, da IA ou dos dois?</h3>
           <p class="bt-mission__text">Seu nome está no trabalho. A responsabilidade também.</p>
           <span class="bt-mission__state">A fazer</span>
+          <a class="bt-btn bt-btn--quiet" href="missao-7.html">Abrir</a>
         </article>
-        <article class="bt-mission">
+        <article class="bt-mission" data-mission="8">
           <div class="bt-mission__meta"><span class="bt-mission__num">8</span><span class="bt-mission__mov">Reger</span><span>20 min</span></div>
           <h3 class="bt-mission__title">A batuta é sua</h3>
           <p class="bt-mission__text">Você escreve o seu pedido e a sua rotina, e mostra em casa.</p>
           <span class="bt-mission__state">A fazer</span>
+          <a class="bt-btn bt-btn--quiet" href="missao-8.html">Abrir</a>
         </article>
       </div>
     </section>
@@ -102,7 +109,7 @@
     <p><strong>Conta paga.</strong> O Batuta recomenda fortemente usar a IA em um plano pago, contratado e configurado pelo seu responsável. Não é condição para participar.</p>
     <p><strong>Suas respostas.</strong> Tudo o que você escreve aqui fica guardado só neste aparelho. Seus responsáveis não leem suas conversas com a IA.</p>
     <p><button class="bt-btn bt-btn--quiet" type="button" data-clear>Apagar minhas respostas</button></p>
-    <p>Protótipo para teste · Batuta, da Usina do Tempo</p>
+    <p>Protótipo para teste: as oito missões estão abertas. No produto, abre uma por semana. · Batuta, da Usina do Tempo</p>
   </footer>
 </div>
 <script src="batuta.js"></script>

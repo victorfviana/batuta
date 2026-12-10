@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Missão 4 · Conferir na fonte · Batuta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="bundle.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <a class="top__name" href="index.html">Batuta</a>
+    <nav class="top__nav" aria-label="Principal"><a href="index.html">Trilha</a><a href="banco.html">Banco de pedidos</a></nav>
+  </header>
+
+  <main>
+    <div class="bt-mission__meta"><span class="bt-mission__num">4</span><span class="bt-mission__mov">Desconfiar</span><span>20 min · Missão 4 de 8</span></div>
+    <h1 class="display">Conferir na fonte</h1>
+    <p class="quote">IA pra pensar mais, não pra pensar menos.</p>
+    <p>Na missão 3 o erro estava plantado. Hoje ninguém plantou nada: você pede à IA uma explicação da matéria desta semana e passa quatro perguntas nela, com o livro aberto. Separe o livro, a apostila ou o caderno do assunto.</p>
+    <ol>
+      <li>Ver: as quatro perguntas (4 min)</li>
+      <li>Fazer: uma resposta de verdade, da sua matéria (5 min)</li>
+      <li>Conferir: as quatro perguntas, com a fonte aberta (8 min)</li>
+      <li>Levar: a regra de hoje, e um teste sem IA (3 min)</li>
+    </ol>
+
+    <!-- VER -->
+    <section class="step" aria-labelledby="h-ver">
+      <div class="step__head"><span class="label">Ver</span><span class="step__time">4 min</span></div>
+      <h2 class="title-1" id="h-ver">As quatro perguntas</h2>
+      <p>Passe as quatro, nesta ordem, em toda resposta de IA que vá virar estudo, trabalho ou resposta de prova.</p>
+      <ol>
+        <li><strong>Confere com a fonte?</strong> Pega data, número, nome, fórmula e citação inventados. Só vale com a fonte aberta ao lado; de memória, é palpite.</li>
+        <li><strong>Serve para o meu caso?</strong> Pega a resposta genérica: certa em geral, mas fora do seu ano, do seu livro ou do que o professor pediu.</li>
+        <li><strong>Tem pedaço que pode ter sido inventado?</strong> Pega o detalhe pequeno e muito específico: o "estudo de 2019", o percentual exato, o link.</li>
+        <li><strong>O que eu esperava ver e não vi?</strong> Pega a resposta certa e incompleta, e a que mostra um lado só.</li>
+      </ol>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Exemplo resolvido</h3>
+      <p><strong>O professor pediu:</strong> explicar, usando a ideia de pressão, por que a comida demora mais para cozinhar em cidades muito altas.</p>
+      <div class="sample">
+        <p><strong>O livro diz:</strong> ao nível do mar, a água ferve a 100 °C. Em altitude maior, a pressão atmosférica é menor, e a água ferve a uma temperatura mais baixa.</p>
+      </div>
+      <div class="sample">
+        <p><strong>A IA respondeu:</strong> "A água sempre ferve a 100 °C. Em cidades altas, como La Paz, ela ferve a uma temperatura mais alta, e por isso a comida demora mais. Segundo um estudo de 2019, 80% dos alunos erram essa questão."</p>
+      </div>
+      <fieldset class="choices field">
+        <legend class="field__q">Pense em cada pergunta antes de tocar.</legend>
+        <label class="choice"><input type="checkbox" data-feedback="e1">1. Confere com a fonte?</label>
+        <div class="feedback" id="e1" hidden><strong>Não.</strong> O livro diz que em altitude a água ferve a temperatura mais <em>baixa</em>. A IA disse "sempre a 100 °C" e, na frase seguinte, "mais alta". Ela se contradiz e contradiz o livro.</div>
+        <label class="choice"><input type="checkbox" data-feedback="e2">2. Serve para o meu caso?</label>
+        <div class="feedback" id="e2" hidden><strong>Não.</strong> O professor pediu a explicação pela pressão. A palavra "pressão" não aparece na resposta.</div>
+        <label class="choice"><input type="checkbox" data-feedback="e3">3. Tem pedaço que pode ter sido inventado?</label>
+        <div class="feedback" id="e3" hidden><strong>Tem.</strong> "Um estudo de 2019" e "80%": número exato, sem nome de quem fez nem onde saiu. Sem fonte, não entra.</div>
+        <label class="choice"><input type="checkbox" data-feedback="e4">4. O que eu esperava ver e não vi?</label>
+        <div class="feedback" id="e4" hidden><strong>A causa.</strong> Faltou dizer que a pressão é menor na altitude e que a água fervendo mais fria cozinha mais devagar. Era o centro da pergunta.</div>
+      </fieldset>
+    </section>
+
+    <!-- FAZER -->
+    <section class="step" aria-labelledby="h-fazer">
+      <div class="step__head"><span class="label">Fazer</span><span class="step__time">5 min · com a IA</span></div>
+      <h2 class="title-1" id="h-fazer">Uma resposta de verdade</h2>
+      <div class="parts">
+        <div class="field">
+          <label for="m4-ano">Seu ano</label>
+          <input type="text" id="m4-ano" data-key="ano" placeholder="Ex.: 1º ano do médio" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="m4-assunto">Matéria e assunto desta semana</label>
+          <input type="text" id="m4-assunto" data-key="m4:assunto" placeholder="Ex.: Geografia, placas tectônicas" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="m4-pedido">O que o professor pediu, ou o que vai cair na prova</label>
+          <textarea id="m4-pedido" data-key="m4:pedido" placeholder="Ex.: explicar os três tipos de limite entre placas, com um exemplo de cada"></textarea>
+        </div>
+      </div>
+      <p>Envie o pedido abaixo. Se você já tem um pedido seu, da missão 2 ou do <a href="banco.html">banco</a>, pode usar o seu.</p>
+      <section class="bt-prompt">
+        <div class="bt-prompt__body"><p class="bt-prompt__text" id="p-exp"><strong>CONTEXTO:</strong> Sou aluno do <mark class="bt-field" data-fill="ano">[seu ano]</mark>. Estou estudando <mark class="bt-field" data-fill="m4:assunto">[matéria e assunto]</mark>. O que preciso saber: <mark class="bt-field" data-fill="m4:pedido">[o que o professor pediu]</mark>.
+<strong>TOM:</strong> Professor direto.
+<strong>TAREFA:</strong> Explique o assunto em até 10 linhas. Depois eu vou conferir tudo no meu livro.
+<strong>QUALIDADE:</strong> Inclua pelo menos duas datas, números, nomes ou fórmulas. Linguagem do meu ano.
+<strong>FORMATO:</strong> Frases numeradas, uma afirmação por frase.</p></div>
+        <div class="bt-prompt__foot"><button class="bt-btn bt-btn--secondary" type="button" data-copy="p-exp">Copiar pedido</button></div>
+      </section>
+      <p class="small">Este pedido não termina com "me faça perguntas" de propósito: hoje você quer a resposta inteira, para conferir.</p>
+    </section>
+
+    <!-- CONFERIR -->
+    <section class="step" aria-labelledby="h-conferir">
+      <div class="step__head"><span class="label">Conferir</span><span class="step__time">8 min · com a fonte aberta</span></div>
+      <h2 class="title-1" id="h-conferir">As quatro perguntas na sua resposta</h2>
+      <p>Abra o livro, a apostila ou o caderno na página do assunto. Responda a cada pergunta olhando para a fonte.</p>
+      <div class="field">
+        <label for="m4-fonte">Qual é a sua fonte? (livro e página, apostila, caderno)</label>
+        <input type="text" id="m4-fonte" data-key="m4:fonte" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="m4-q1">1. Confere com a fonte? Anote cada data, número, nome ou fórmula, e se bateu.</label>
+        <textarea id="m4-q1" data-key="m4:q1"></textarea>
+      </div>
+      <div class="field">
+        <label for="m4-q2">2. Serve para o meu caso? Está no nível do seu ano e responde o que o professor pediu?</label>
+        <textarea id="m4-q2" data-key="m4:q2"></textarea>
+      </div>
+      <div class="field">
+        <label for="m4-q3">3. Tem pedaço que pode ter sido inventado? O que você não achou em lugar nenhum?</label>
+        <textarea id="m4-q3" data-key="m4:q3"></textarea>
+      </div>
+      <div class="field">
+        <label for="m4-q4">4. O que você esperava ver e não viu? Compare com os títulos e os destaques do livro.</label>
+        <textarea id="m4-q4" data-key="m4:q4"></textarea>
+      </div>
+      <fieldset class="choices field">
+        <legend class="field__q">O que você encontrou?</legend>
+        <label class="choice"><input type="radio" name="m4-res" data-key="m4:res" value="erro" data-feedback="r1">Um erro: algo que não bate com a fonte</label>
+        <div class="feedback" id="r1" hidden>Você pegou um erro real, na sua matéria, sem ninguém avisar que ele estava lá. Anote abaixo.</div>
+        <label class="choice"><input type="radio" name="m4-res" data-key="m4:res" value="falta" data-feedback="r2">Uma falta: estava certa, mas incompleta</label>
+        <div class="feedback" id="r2" hidden>Também conta como erro pego. Se você estudasse só pela resposta, perderia esse pedaço na prova.</div>
+        <label class="choice"><input type="radio" name="m4-res" data-key="m4:res" value="espera" data-feedback="r3">Algo que não consegui conferir</label>
+        <div class="feedback" id="r3" hidden>Fica em espera. "Não olhei" não é "está certo". Pergunte ao professor ou deixe fora.</div>
+        <label class="choice"><input type="radio" name="m4-res" data-key="m4:res" value="nada" data-feedback="r4">Conferi tudo e bateu</label>
+        <div class="feedback" id="r4" hidden>Acontece, e é bom. Agora a resposta é sua: você sabe de onde vem cada parte. Liste abaixo o que conferiu.</div>
+      </fieldset>
+      <div class="field">
+        <label for="m4-achado">Anote o achado: o que a IA disse, o que a fonte diz.</label>
+        <textarea id="m4-achado" data-key="m4:achado"></textarea>
+        <p class="small">Guarde. Na missão 8, você vai mostrar em casa o melhor erro que pegou.</p>
+      </div>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Se sobrar tempo: a segunda leitura</h3>
+      <p>Quem escreveu não é bom revisor de si mesmo. Abra uma conversa nova e use o pedido "Conferir uma resposta", que separa as afirmações e diz onde conferir cada uma.</p>
+      <a class="bt-btn bt-btn--secondary" href="banco.html#Todas">Abrir o pedido no banco</a>
+      <p class="small" style="margin-top:var(--space-3)">A segunda leitura aponta onde olhar. Quem confere continua sendo você, com a fonte.</p>
+    </section>
+
+    <!-- LEVAR -->
+    <section class="step" aria-labelledby="h-levar">
+      <div class="step__head"><span class="label">Levar</span><span class="step__time">3 min · feche a IA</span></div>
+      <h2 class="title-1" id="h-levar">A regra de hoje</h2>
+      <p class="quote">"Não olhei" não é "está certo".</p>
+      <ul>
+        <li>Confere com a fonte? Serve para o meu caso? Tem pedaço inventado? O que faltou?</li>
+        <li>A fonte é o livro, a apostila, o caderno, o site oficial. Outra resposta de IA não é fonte.</li>
+        <li>Em assunto que você ainda não conhece, confira mais, e não menos: é onde você menos percebe o erro.</li>
+      </ul>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Teste sem IA</h3>
+      <p>Feche a aba da IA e não role a página para cima.</p>
+      <div class="field">
+        <label for="m4-t1">1. Escreva de memória as quatro perguntas.</label>
+        <textarea id="m4-t1" data-key="m4:t1"></textarea>
+      </div>
+      <fieldset class="choices field">
+        <legend class="field__q">2. Você perguntou a mesma coisa a duas IAs diferentes, e as duas deram a mesma resposta. Está conferido?</legend>
+        <label class="choice"><input type="radio" name="m4-t2" data-key="m4:t2" value="s" data-feedback="t2-s">Sim</label>
+        <div class="feedback" id="t2-s" hidden>Não. As duas aprenderam com textos parecidos e podem repetir o mesmo erro. Conferir é ir à fonte.</div>
+        <label class="choice"><input type="radio" name="m4-t2" data-key="m4:t2" value="n" data-feedback="t2-n">Não</label>
+        <div class="feedback" id="t2-n" hidden>Isso. Duas IAs podem repetir o mesmo erro. Conferir é ir à fonte.</div>
+      </fieldset>
+      <div class="field">
+        <label for="m4-t3">3. Sem olhar a conversa: explique em 4 linhas o assunto de hoje, só com o que você conferiu.</label>
+        <textarea id="m4-t3" data-key="m4:t3"></textarea>
+        <p class="small">Se não saiu, é só um aviso de onde voltar: releia a página do livro, não a resposta da IA.</p>
+      </div>
+    </section>
+
+    <section class="bt-stop" aria-labelledby="h-fim">
+      <h2 class="bt-stop__title" id="h-fim">Por hoje é isso.</h2>
+      <p class="bt-stop__text">Você passou as quatro perguntas numa resposta da sua matéria, com a fonte aberta. Em casa, mostre o que você achou e onde conferiu.</p>
+      <span class="bt-stop__next">Depois vem a missão 5: tenta primeiro, pede a dica depois.</span>
+      <button class="bt-btn bt-btn--primary" type="button" data-done="4" aria-pressed="false">Marcar missão como feita</button>
+      <p class="small" id="feita-msg" hidden>Guardado neste aparelho. <a href="index.html">Voltar para a trilha</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Tudo o que você escreveu fica guardado só neste aparelho. Nada é enviado.</p>
+    <p>O Batuta recomenda fortemente usar a IA em um plano pago, contratado e configurado pelo seu responsável. Não é condição para participar.</p>
+    <p>Protótipo para teste · Batuta, da Usina do Tempo</p>
+  </footer>
+</div>
+<script src="batuta.js"></script>
+</body>
+</html>

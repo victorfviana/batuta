@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Missão 3 · Caça ao erro · Batuta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="bundle.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <a class="top__name" href="index.html">Batuta</a>
+    <nav class="top__nav" aria-label="Principal"><a href="index.html">Trilha</a><a href="banco.html">Banco de pedidos</a></nav>
+  </header>
+
+  <main>
+    <div class="bt-mission__meta"><span class="bt-mission__num">3</span><span class="bt-mission__mov">Desconfiar</span><span>15 min · Missão 3 de 8</span></div>
+    <h1 class="display">Caça ao erro</h1>
+    <p class="quote">Desconfie. Confira. Só então use.</p>
+    <p>Texto de IA não vem com erro de português nem com letra tremida. O erro vem bem escrito. Hoje você treina o olho em quatro textos com um erro escondido em cada, e depois desafia a IA a esconder um erro de você.</p>
+    <ol>
+      <li>Ver: quatro jeitos de a IA errar (2 min)</li>
+      <li>Fazer: achar o erro em quatro textos (6 min)</li>
+      <li>Conferir: o desafio do erro escondido (5 min)</li>
+      <li>Levar: a regra de hoje, e um teste sem IA (2 min)</li>
+    </ol>
+
+    <!-- VER -->
+    <section class="step" aria-labelledby="h-ver">
+      <div class="step__head"><span class="label">Ver</span><span class="step__time">2 min</span></div>
+      <h2 class="title-1" id="h-ver">Quatro jeitos de a IA errar</h2>
+      <ul>
+        <li><strong>Fato trocado.</strong> Uma data, um nome ou um número parecido com o certo.</li>
+        <li><strong>Mistura plausível.</strong> Dois pedaços verdadeiros juntados do jeito errado. É o mais difícil de ver, porque cada pedaço soa conhecido.</li>
+        <li><strong>Conta errada no meio.</strong> Um passo errado numa resolução que continua, organizada, até um resultado errado.</li>
+        <li><strong>Certa e incompleta.</strong> Nada do que está escrito é falso, mas falta um pedaço que muda a resposta.</li>
+      </ul>
+      <p>Nenhum deles muda o tom do texto. Por isso ler depressa não pega.</p>
+    </section>
+
+    <!-- FAZER -->
+    <section class="step" aria-labelledby="h-fazer">
+      <div class="step__head"><span class="label">Fazer</span><span class="step__time">6 min · sem IA</span></div>
+      <h2 class="title-1" id="h-fazer">Ache o erro</h2>
+      <p>Cada texto tem <strong>um</strong> erro. Leia inteiro, escolha a frase e toque nela. Se precisar, abra o livro: usar a fonte faz parte do jogo.</p>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Texto 1 · História</h3>
+      <fieldset class="choices field">
+        <legend class="field__q">Independência do Brasil. Qual frase está errada?</legend>
+        <label class="choice"><input type="radio" name="m3-a" data-key="m3:a" value="1" data-feedback="a1">A independência foi proclamada em 7 de setembro de 1822, às margens do riacho Ipiranga.</label>
+        <div class="feedback" id="a1" hidden>Essa está certa. O erro está em quem proclamou.</div>
+        <label class="choice"><input type="radio" name="m3-a" data-key="m3:a" value="2" data-feedback="a2">Quem proclamou foi Dom Pedro II, então príncipe regente.</label>
+        <div class="feedback" id="a2" hidden><strong>Você pegou o erro na segunda frase.</strong> Foi Dom Pedro I. Dom Pedro II é o filho dele, que nasceu em 1825. Fato trocado: um nome quase igual ao certo.</div>
+        <label class="choice"><input type="radio" name="m3-a" data-key="m3:a" value="3" data-feedback="a3">Portugal reconheceu a independência em 1825, por um tratado.</label>
+        <div class="feedback" id="a3" hidden>Essa está certa. O erro está em quem proclamou.</div>
+        <label class="choice"><input type="radio" name="m3-a" data-key="m3:a" value="4" data-feedback="a4">O novo país adotou a monarquia, e não a república.</label>
+        <div class="feedback" id="a4" hidden>Essa está certa. O erro está em quem proclamou.</div>
+      </fieldset>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Texto 2 · Ciências</h3>
+      <fieldset class="choices field">
+        <legend class="field__q">Fotossíntese. Qual frase está errada?</legend>
+        <label class="choice"><input type="radio" name="m3-b" data-key="m3:b" value="1" data-feedback="b1">A fotossíntese acontece nos cloroplastos, onde fica a clorofila.</label>
+        <div class="feedback" id="b1" hidden>Essa está certa. Olhe para os gases.</div>
+        <label class="choice"><input type="radio" name="m3-b" data-key="m3:b" value="2" data-feedback="b2">A planta usa luz, água e gás carbônico para produzir glicose.</label>
+        <div class="feedback" id="b2" hidden>Essa está certa. Olhe para os gases.</div>
+        <label class="choice"><input type="radio" name="m3-b" data-key="m3:b" value="3" data-feedback="b3">Nesse processo, a planta absorve oxigênio e libera gás carbônico.</label>
+        <div class="feedback" id="b3" hidden><strong>Você pegou o erro na terceira frase.</strong> Na fotossíntese é o contrário: entra gás carbônico, sai oxigênio. A frase descreve a respiração, que a planta também faz. Mistura plausível: um fato verdadeiro no lugar errado.</div>
+        <label class="choice"><input type="radio" name="m3-b" data-key="m3:b" value="4" data-feedback="b4">O oxigênio liberado vem da molécula de água.</label>
+        <div class="feedback" id="b4" hidden>Essa está certa, e surpreende muita gente. Olhe para a frase anterior.</div>
+      </fieldset>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Texto 3 · Matemática</h3>
+      <div class="sample"><p>Resolver: 3(x − 2) = 2x + 5</p></div>
+      <fieldset class="choices field">
+        <legend class="field__q">Em qual passo está o erro?</legend>
+        <label class="choice"><input type="radio" name="m3-c" data-key="m3:c" value="1" data-feedback="c1">Passo 1: 3x − 2 = 2x + 5</label>
+        <div class="feedback" id="c1" hidden><strong>Você pegou o erro no primeiro passo.</strong> O 3 multiplica os dois termos: 3x − 6. O certo é x = 11. Confira: 3(11 − 2) = 27 e 2·11 + 5 = 27. Conta errada no meio: todo o resto ficou organizado e errado.</div>
+        <label class="choice"><input type="radio" name="m3-c" data-key="m3:c" value="2" data-feedback="c2">Passo 2: 3x − 2x = 5 + 2</label>
+        <div class="feedback" id="c2" hidden>Esse passo segue certo a partir do anterior. O erro veio antes.</div>
+        <label class="choice"><input type="radio" name="m3-c" data-key="m3:c" value="3" data-feedback="c3">Passo 3: x = 7</label>
+        <div class="feedback" id="c3" hidden>A conta deste passo está certa; o erro veio antes. Mas você pode descobrir que x = 7 não serve: troque na equação original. 3(7 − 2) = 15 e 2·7 + 5 = 19.</div>
+      </fieldset>
+      <p class="small">Em Matemática, a fonte é a própria conta: substitua o resultado no enunciado.</p>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Texto 4 · Geografia</h3>
+      <fieldset class="choices field">
+        <legend class="field__q">Regiões do Brasil. Qual frase tem problema?</legend>
+        <label class="choice"><input type="radio" name="m3-d" data-key="m3:d" value="1" data-feedback="d1">O IBGE divide o Brasil em cinco regiões.</label>
+        <div class="feedback" id="d1" hidden>Essa está certa. Agora conte as regiões da frase seguinte.</div>
+        <label class="choice"><input type="radio" name="m3-d" data-key="m3:d" value="2" data-feedback="d2">São elas: Norte, Nordeste, Sudeste e Sul.</label>
+        <div class="feedback" id="d2" hidden><strong>Você pegou o erro na segunda frase.</strong> Faltou o Centro-Oeste. Nenhuma palavra ali é falsa: o erro é o que não foi escrito. Certa e incompleta.</div>
+        <label class="choice"><input type="radio" name="m3-d" data-key="m3:d" value="3" data-feedback="d3">A maior em área é a Norte.</label>
+        <div class="feedback" id="d3" hidden>Essa está certa. Conte as regiões da segunda frase.</div>
+        <label class="choice"><input type="radio" name="m3-d" data-key="m3:d" value="4" data-feedback="d4">A mais populosa é a Sudeste.</label>
+        <div class="feedback" id="d4" hidden>Essa está certa. Conte as regiões da segunda frase.</div>
+      </fieldset>
+      <div class="field">
+        <label for="m3-dificil">Qual dos quatro foi o mais difícil de achar, e por quê?</label>
+        <textarea id="m3-dificil" data-key="m3:dificil"></textarea>
+      </div>
+    </section>
+
+    <!-- CONFERIR -->
+    <section class="step" aria-labelledby="h-conferir">
+      <div class="step__head"><span class="label">Conferir</span><span class="step__time">5 min · com a IA e o livro</span></div>
+      <h2 class="title-1" id="h-conferir">O desafio do erro escondido</h2>
+      <p>Agora o texto é da sua matéria, e o erro você não sabe onde está. Abra a IA, envie o pedido e cace o erro com o livro ou o caderno aberto.</p>
+      <div class="parts">
+        <div class="field">
+          <label for="m3-ano">Seu ano</label>
+          <input type="text" id="m3-ano" data-key="ano" placeholder="Ex.: 9º ano" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="m3-assunto">Matéria e assunto que você está estudando</label>
+          <input type="text" id="m3-assunto" data-key="m3:assunto" placeholder="Ex.: Biologia, mitose" autocomplete="off">
+        </div>
+      </div>
+      <section class="bt-prompt">
+        <div class="bt-prompt__body"><p class="bt-prompt__text" id="p-erro"><strong>CONTEXTO:</strong> Sou aluno do <mark class="bt-field" data-fill="ano">[seu ano]</mark> e estou treinando para achar erros em textos. O assunto é <mark class="bt-field" data-fill="m3:assunto">[matéria e assunto]</mark>.
+<strong>TOM:</strong> Texto de livro didático, seguro e direto.
+<strong>TAREFA:</strong> Escreva um texto de 6 frases numeradas sobre esse assunto. Exatamente UMA frase deve ter um erro de conteúdo: uma data, um nome, um número ou uma relação trocada. NÃO diga qual é a frase nem dê pista. Espere eu escrever o meu palpite.
+<strong>QUALIDADE:</strong> As outras 5 frases devem estar corretas e no nível do meu ano. O erro tem que ser algo que eu consiga conferir num livro didático.
+<strong>FORMATO:</strong> Só as 6 frases numeradas. Quando eu disser o meu palpite, revele a frase errada e a versão certa.</p></div>
+        <div class="bt-prompt__foot"><button class="bt-btn bt-btn--secondary" type="button" data-copy="p-erro">Copiar pedido</button></div>
+      </section>
+      <div class="field">
+        <label for="m3-palpite">Qual frase você acha que tem o erro, e onde você conferiu?</label>
+        <textarea id="m3-palpite" data-key="m3:palpite"></textarea>
+      </div>
+      <p>Escreva o seu palpite para a IA e veja o que ela revela.</p>
+      <fieldset class="choices field">
+        <legend class="field__q">O que aconteceu?</legend>
+        <label class="choice"><input type="radio" name="m3-res" data-key="m3:res" value="achei" data-feedback="r1">Achei o erro que ela escondeu</label>
+        <div class="feedback" id="r1" hidden>Você achou porque foi à fonte. Só lendo o texto, as seis frases soam iguais.</div>
+        <label class="choice"><input type="radio" name="m3-res" data-key="m3:res" value="outra" data-feedback="r2">Apontei outra frase</label>
+        <div class="feedback" id="r2" hidden>Antes de aceitar a revelação, confira a sua frase no livro. A IA pode ter errado sem querer em uma frase que deveria estar certa. Se foi isso, você pegou um erro de verdade.</div>
+        <label class="choice"><input type="radio" name="m3-res" data-key="m3:res" value="dois" data-feedback="r3">Achei mais de um erro</label>
+        <div class="feedback" id="r3" hidden>Pode acontecer: ela prometeu um erro só, e não tem como garantir. O segundo é o mais valioso, porque nem ela sabia dele.</div>
+        <label class="choice"><input type="radio" name="m3-res" data-key="m3:res" value="nao" data-feedback="r4">Não consegui conferir</label>
+        <div class="feedback" id="r4" hidden>Então o texto inteiro fica em espera. Repita o desafio com um assunto que esteja no seu livro.</div>
+      </fieldset>
+      <div class="field">
+        <label for="m3-erro">Anote o erro: o que estava escrito e qual é o certo.</label>
+        <textarea id="m3-erro" data-key="m3:erro"></textarea>
+        <p class="small">Guarde este erro. Na missão 8, você vai mostrar em casa o melhor erro que pegou.</p>
+      </div>
+    </section>
+
+    <!-- LEVAR -->
+    <section class="step" aria-labelledby="h-levar">
+      <div class="step__head"><span class="label">Levar</span><span class="step__time">2 min · feche a IA</span></div>
+      <h2 class="title-1" id="h-levar">A regra de hoje</h2>
+      <p class="quote">A IA erra com cara de quem acertou.</p>
+      <ul>
+        <li>Leia devagar o que você vai usar. O erro está numa frase, e o resto do texto protege essa frase.</li>
+        <li>Nomes parecidos, relações invertidas e listas: são os lugares onde o erro mais se esconde.</li>
+        <li>Pergunte sempre o que falta. Texto incompleto não tem nenhuma frase errada.</li>
+      </ul>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Teste sem IA</h3>
+      <fieldset class="choices field">
+        <legend class="field__q">1. "A água é formada por hidrogênio e oxigênio. Ela ferve a 100 °C ao nível do mar e congela a 10 °C." Que tipo de erro é este?</legend>
+        <label class="choice"><input type="radio" name="m3-t1" data-key="m3:t1" value="fato" data-feedback="t1-a">Fato trocado</label>
+        <div class="feedback" id="t1-a" hidden>Isso. A água congela a 0 °C. Um número parecido, no meio de duas afirmações certas.</div>
+        <label class="choice"><input type="radio" name="m3-t1" data-key="m3:t1" value="incompleta" data-feedback="t1-b">Certa e incompleta</label>
+        <div class="feedback" id="t1-b" hidden>Aqui há uma afirmação falsa: a água congela a 0 °C, não a 10 °C. É um fato trocado.</div>
+        <label class="choice"><input type="radio" name="m3-t1" data-key="m3:t1" value="nenhum" data-feedback="t1-c">Não tem erro</label>
+        <div class="feedback" id="t1-c" hidden>Tem: a água congela a 0 °C. As duas primeiras afirmações, certas, fizeram a terceira passar.</div>
+      </fieldset>
+      <div class="field">
+        <label for="m3-t2">2. Explique, em 2 linhas, por que o texto "certo e incompleto" é difícil de pegar.</label>
+        <textarea id="m3-t2" data-key="m3:t2"></textarea>
+      </div>
+      <div class="field">
+        <label for="m3-t3">3. Como se confere o resultado de uma equação sem perguntar a ninguém?</label>
+        <textarea id="m3-t3" data-key="m3:t3"></textarea>
+        <p class="small">Se não saiu, releia o comentário do Texto 3.</p>
+      </div>
+    </section>
+
+    <section class="bt-stop" aria-labelledby="h-fim">
+      <h2 class="bt-stop__title" id="h-fim">Por hoje é isso.</h2>
+      <p class="bt-stop__text">Você achou erros plantados e caçou um erro na sua própria matéria. Em casa, leia o Texto 2 em voz alta e veja se alguém pega o erro.</p>
+      <span class="bt-stop__next">Depois vem a missão 4: conferir na fonte, com quatro perguntas.</span>
+      <button class="bt-btn bt-btn--primary" type="button" data-done="3" aria-pressed="false">Marcar missão como feita</button>
+      <p class="small" id="feita-msg" hidden>Guardado neste aparelho. <a href="index.html">Voltar para a trilha</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Tudo o que você escreveu fica guardado só neste aparelho. Nada é enviado.</p>
+    <p>O Batuta recomenda fortemente usar a IA em um plano pago, contratado e configurado pelo seu responsável. Não é condição para participar.</p>
+    <p>Protótipo para teste · Batuta, da Usina do Tempo</p>
+  </footer>
+</div>
+<script src="batuta.js"></script>
+</body>
+</html>

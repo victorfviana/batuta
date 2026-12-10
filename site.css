@@ -54,3 +54,10 @@ textarea{min-height:112px;resize:vertical}
 @media (max-width:480px){.display{font-size:40px}.bt-btn{width:100%}.bt-btn--quiet{width:auto}}
 .bt-prompt__note{margin:0;max-width:none;padding:var(--space-4) var(--space-6);border-bottom:2px solid var(--line);font-size:14px;line-height:1.45;color:var(--ink-muted)}
 .bt-prompt__note--after{border-bottom:0;border-top:2px solid var(--line)}
+.bt-prompt__text strong{color:var(--brand-text)}
+.sample{padding:var(--space-4);border-left:4px solid var(--line-strong);background:var(--surface-sunken);border-radius:0 var(--radius-md) var(--radius-md) 0;margin-bottom:var(--space-4)}
+.sample p:last-child{margin-bottom:0}
+.kept{padding:var(--space-3) var(--space-4);border:2px dashed var(--line-strong);border-radius:var(--radius-md);white-space:pre-wrap;overflow-wrap:anywhere}
+.parts{display:grid;gap:var(--space-3);margin-bottom:var(--space-6)}
+.parts .field{margin:0}
+.parts textarea{min-height:72px}
