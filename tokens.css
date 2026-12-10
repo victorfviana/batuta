@@ -1,0 +1,24 @@
+/* Batuta — valores de batuta-design-system/project/tokens.json. Ao mudar um token lá, mude aqui. */
+:root{
+  --surface:#f7f4ef;--surface-raised:#fffdf9;--surface-sunken:#ede7dd;
+  --ink:#1c1917;--ink-muted:#57534e;--line:#d9d0c3;--line-strong:#8a8178;
+  --brand:#ff904d;--on-brand:#1c1917;--brand-text:#b84710;--brand-soft:#f6e4d4;
+  --accent:#2b4bee;--on-accent:#ffffff;--accent-soft:#e1e6fd;
+  --ok:#0b6e75;--ok-soft:#ddf0ef;--warn:#8a5a00;--warn-soft:#f8ebd3;--danger:#b3261e;--danger-soft:#f9e0dd;
+  --focus:var(--accent);
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-12:48px;--space-16:64px;
+  --radius-sm:6px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;
+  --touch-min:48px;--measure:34em;
+  --font-display:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;
+  --font-body:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,system-ui,sans-serif;
+  --font-mono:"Atkinson Hyperlegible Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --surface:#15130f;--surface-raised:#211d18;--surface-sunken:#0e0c0a;
+    --ink:#f5efe6;--ink-muted:#b5aca0;--line:#3a342c;--line-strong:#8f867c;
+    --brand-text:#ff904d;--brand-soft:#3a2414;
+    --accent:#8fa6ff;--on-accent:#15130f;--accent-soft:#1b2350;
+    --ok:#6fd3d9;--ok-soft:#12302f;--warn:#f2c14e;--warn-soft:#33270c;--danger:#ff8a80;--danger-soft:#3a1614;
+  }
+}

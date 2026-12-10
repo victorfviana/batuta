@@ -1,0 +1,63 @@
+/* Batuta — componentes em HTML e CSS. Todos os valores vêm de tokens.css. */
+
+.bt-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);box-sizing:border-box;min-height:var(--touch-min);padding:0 var(--space-6);border:2px solid transparent;border-radius:var(--radius-pill);font-family:var(--font-body);font-size:17px;font-weight:700;line-height:1.2;text-decoration:none;cursor:pointer;transition:transform .12s ease}
+.bt-btn:active{transform:scale(.97)}
+.bt-btn:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.bt-btn--primary{background:var(--brand);color:var(--on-brand)}
+.bt-btn--secondary{background:var(--surface-raised);color:var(--ink);border-color:var(--line-strong)}
+.bt-btn--quiet{background:none;color:var(--accent);padding:0 var(--space-2);text-decoration:underline;text-underline-offset:3px}
+.bt-btn[disabled],.bt-btn[aria-disabled="true"]{opacity:.5;cursor:not-allowed;transform:none}
+
+.bt-mission{box-sizing:border-box;display:flex;flex-direction:column;gap:var(--space-3);padding:var(--space-6);background:var(--surface-raised);border:2px solid var(--line);border-radius:var(--radius-lg);font-family:var(--font-body);color:var(--ink)}
+.bt-mission__meta{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2);font-size:14px;line-height:1.45;color:var(--ink-muted)}
+.bt-mission__num{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:var(--radius-pill);border:2px solid var(--line-strong);box-sizing:border-box;font-weight:700;color:var(--ink)}
+.bt-mission__mov{padding:var(--space-1) var(--space-3);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--ink);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.bt-mission__title{margin:0;font-family:var(--font-display);font-size:24px;line-height:1.2;font-weight:700}
+.bt-mission__text{margin:0;font-size:17px;line-height:1.55}
+.bt-mission__state{font-size:14px;font-weight:700;color:var(--ink-muted)}
+.bt-mission.is-current{border-color:var(--accent)}
+.bt-mission.is-current .bt-mission__num{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.bt-mission.is-done .bt-mission__num{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.bt-mission.is-done .bt-mission__state{color:var(--accent)}
+
+.bt-prompt{box-sizing:border-box;background:var(--surface-raised);border:2px solid var(--line);border-radius:var(--radius-md);color:var(--ink);overflow:hidden}
+.bt-prompt__head{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);padding:var(--space-4) var(--space-6);border-bottom:2px solid var(--line);font-family:var(--font-display);font-size:19px;line-height:1.3;font-weight:700}
+.bt-prompt__body{margin:0;padding:var(--space-6);display:flex;flex-direction:column;gap:var(--space-4)}
+.bt-prompt__part{margin:0;display:grid;gap:var(--space-1)}
+.bt-prompt__label{font-family:var(--font-body);font-size:13px;line-height:1.2;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-text)}
+.bt-prompt__text{margin:0;font-family:var(--font-mono);font-size:16px;line-height:1.6}
+.bt-field{padding:1px var(--space-1);border-radius:var(--radius-sm);background:var(--brand-soft);color:var(--ink);font-weight:700}
+.bt-prompt__foot{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3);padding:var(--space-4) var(--space-6);border-top:2px solid var(--line)}
+.bt-prompt__hint{font-family:var(--font-body);font-size:14px;line-height:1.45;color:var(--ink-muted)}
+
+.bt-sigilo{display:inline-flex;align-items:center;gap:var(--space-2);min-height:32px;box-sizing:border-box;padding:var(--space-1) var(--space-3);border-radius:var(--radius-pill);font-family:var(--font-body);font-size:14px;line-height:1.45;font-weight:700}
+.bt-sigilo::before{content:"";flex:none;width:12px;height:12px;background:currentColor}
+.bt-sigilo--pode{background:var(--ok-soft);color:var(--ok)}
+.bt-sigilo--pode::before{border-radius:50%}
+.bt-sigilo--cuidado{background:var(--warn-soft);color:var(--warn)}
+.bt-sigilo--cuidado::before{clip-path:polygon(50% 0,100% 100%,0 100%)}
+.bt-sigilo--nunca{background:var(--danger-soft);color:var(--danger)}
+
+.bt-map{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-2);font-family:var(--font-body);color:var(--ink)}
+.bt-map__step{position:relative;display:flex;flex-direction:column;gap:var(--space-2);padding-top:var(--space-1)}
+.bt-map__step::before{content:"";position:absolute;top:calc(var(--space-1) + 19px);left:40px;right:calc(-1 * var(--space-2));height:2px;background:var(--line-strong)}
+.bt-map__step:last-child::before{display:none}
+.bt-map__disc{position:relative;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;box-sizing:border-box;border-radius:var(--radius-pill);border:2px solid var(--line-strong);background:var(--surface);font-weight:700;font-size:17px}
+.bt-map__name{font-family:var(--font-display);font-size:19px;line-height:1.3;font-weight:700}
+.bt-map__note{font-size:14px;line-height:1.45;color:var(--ink-muted)}
+.bt-map__step.is-done .bt-map__disc{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.bt-map__step.is-done::before{background:var(--accent)}
+.bt-map__step.is-current .bt-map__disc{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+@media (max-width:480px){
+  .bt-map{grid-template-columns:1fr;gap:var(--space-4)}
+  .bt-map__step{flex-direction:row;align-items:center;flex-wrap:wrap;padding-top:0}
+  .bt-map__step::before{top:40px;left:19px;right:auto;width:2px;height:var(--space-4)}
+  .bt-map__note{flex-basis:100%;padding-left:48px;margin-top:calc(-1 * var(--space-2))}
+}
+
+.bt-stop{box-sizing:border-box;display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-3);padding:var(--space-8) var(--space-6);background:var(--surface-sunken);border-radius:var(--radius-md);font-family:var(--font-body);color:var(--ink)}
+.bt-stop__title{margin:0;font-family:var(--font-display);font-size:32px;line-height:1.1;font-weight:800}
+.bt-stop__text{margin:0;font-size:17px;line-height:1.55;max-width:var(--measure)}
+.bt-stop__next{font-size:14px;line-height:1.45;color:var(--ink-muted)}
+
+@media (prefers-reduced-motion:reduce){.bt-btn{transition:none}.bt-btn:active{transform:none}}

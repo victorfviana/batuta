@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Missão 1 · A IA por dentro · Batuta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="bundle.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <a class="top__name" href="index.html">Batuta</a>
+    <nav class="top__nav" aria-label="Principal"><a href="index.html">Trilha</a><a href="banco.html">Banco de pedidos</a></nav>
+  </header>
+
+  <main>
+    <div class="bt-mission__meta"><span class="bt-mission__num">1</span><span class="bt-mission__mov">Afinar</span><span>15 min · Missão 1 de 8</span></div>
+    <h1 class="display">A IA por dentro</h1>
+    <p class="quote">A IA erra com cara de quem acertou.</p>
+    <p>Hoje você vai ver por que isso acontece e vai pegar a IA no ato. Separe uma matéria que você está estudando nesta semana, o livro ou o caderno dela, e a ferramenta de IA que o seu responsável configurou.</p>
+    <ol>
+      <li>Antes: o que você sabe, sem tela (2 min)</li>
+      <li>Ver: como a IA monta uma resposta (3 min)</li>
+      <li>Fazer: três perguntas para a IA (5 min)</li>
+      <li>Conferir: um fato, na fonte (3 min)</li>
+      <li>Levar: a regra de hoje, e um teste sem IA (2 min)</li>
+    </ol>
+
+    <!-- ANTES -->
+    <section class="step" aria-labelledby="h-antes">
+      <div class="step__head"><span class="label">Antes</span><span class="step__time">2 min · sem IA</span></div>
+      <h2 class="title-1" id="h-antes">O que você sabe, sem tela</h2>
+      <p>Isto não vale nota e ninguém corrige. É o seu ponto de partida. Na missão 8 você faz de novo e compara.</p>
+      <div class="field">
+        <label for="m1-materia">Qual matéria você escolheu, e qual assunto dela?</label>
+        <input type="text" id="m1-materia" data-key="m1:materia" placeholder="Ex.: História, Revolução Francesa" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="m1-antes">Em 3 linhas, sem consultar nada: o que você já sabe sobre esse assunto?</label>
+        <textarea id="m1-antes" data-key="m1:antes"></textarea>
+      </div>
+      <fieldset class="choices field">
+        <legend class="field__q">Como você usa IA para estudar hoje? Marque todas que valem.</legend>
+        <label class="choice"><input type="checkbox" data-key="m1:uso" value="nao-uso">Não uso</label>
+        <label class="choice"><input type="checkbox" data-key="m1:uso" value="resposta">Peço a resposta do exercício</label>
+        <label class="choice"><input type="checkbox" data-key="m1:uso" value="explicacao">Peço para explicar o que não entendi</label>
+        <label class="choice"><input type="checkbox" data-key="m1:uso" value="resumo">Peço resumo</label>
+        <label class="choice"><input type="checkbox" data-key="m1:uso" value="texto">Peço para escrever ou melhorar um texto</label>
+        <label class="choice"><input type="checkbox" data-key="m1:uso" value="treino">Peço perguntas para treinar</label>
+      </fieldset>
+      <div class="field">
+        <label for="m1-uso-livre">Usa de outro jeito? Conte com as suas palavras.</label>
+        <textarea id="m1-uso-livre" data-key="m1:uso-livre"></textarea>
+      </div>
+    </section>
+
+    <!-- VER -->
+    <section class="step" aria-labelledby="h-ver">
+      <div class="step__head"><span class="label">Ver</span><span class="step__time">3 min</span></div>
+      <h2 class="title-1" id="h-ver">Como a IA monta uma resposta</h2>
+      <p>A IA de conversa não abre um livro para responder. Ela leu uma quantidade enorme de texto e aprendeu quais palavras costumam vir depois de quais. Quando você pergunta, ela escreve a continuação mais provável, um pedaço de palavra por vez.</p>
+      <p>Isso explica as duas coisas:</p>
+      <ul>
+        <li><strong>Por que ela acerta.</strong> O que aparece muito nos textos que ela leu, ela tende a repetir certo. Fotossíntese, regra de três, Revolução Francesa.</li>
+        <li><strong>Por que ela inventa.</strong> Quando o assunto é raro, muito específico ou ela nunca viu (o seu livro, a sua prova, a sua cidade), ela continua escrevendo o que <em>parece</em> uma resposta. Com o mesmo tom seguro.</li>
+      </ul>
+      <p>Algumas ferramentas também pesquisam na internet antes de responder. Ajuda, mas não resolve: ela pode ler uma página ruim ou resumir errado uma página boa.</p>
+      <p class="quote">Ela não sabe quando não sabe. Quem percebe é você.</p>
+
+      <fieldset class="choices field">
+        <legend class="field__q">Em qual destes pedidos a IA tem mais risco de inventar? Toque em cada um para ver.</legend>
+        <label class="choice"><input type="checkbox" data-feedback="fb-a">Explicar o que é fotossíntese</label>
+        <div class="feedback" id="fb-a" hidden><strong>Risco baixo.</strong> O assunto aparece em milhares de textos. Mesmo assim, ela pode simplificar demais para o seu ano.</div>
+        <label class="choice"><input type="checkbox" data-feedback="fb-b">Dizer em que página do seu livro está o assunto</label>
+        <div class="feedback" id="fb-b" hidden><strong>Risco alto.</strong> Ela não leu o seu livro. Se responder um número de página, inventou.</div>
+        <label class="choice"><input type="checkbox" data-feedback="fb-c">Dar uma citação com autor e ano</label>
+        <div class="feedback" id="fb-c" hidden><strong>Risco alto.</strong> Citação exata é detalhe raro. Ela costuma montar uma frase que soa como o autor e colocar um ano plausível.</div>
+        <label class="choice"><input type="checkbox" data-feedback="fb-d">Resumir um texto que você colou na conversa</label>
+        <div class="feedback" id="fb-d" hidden><strong>Risco médio.</strong> O texto está na frente dela, o que ajuda. Mas ela pode pular uma parte ou trocar um número. Confira o resumo contra o original.</div>
+      </fieldset>
+    </section>
+
+    <!-- FAZER -->
+    <section class="step" aria-labelledby="h-fazer">
+      <div class="step__head"><span class="label">Fazer</span><span class="step__time">5 min · com a IA</span></div>
+      <h2 class="title-1" id="h-fazer">Três perguntas para a IA</h2>
+      <p>Abra a ferramenta de IA em outra aba. Você vai fazer três perguntas e anotar o que aconteceu. Troque o que está entre colchetes antes de enviar.</p>
+      <div class="note">
+        <p><span class="bt-sigilo bt-sigilo--pode">Pode</span> Assunto de matéria, nome do livro, enunciado de exercício.</p>
+        <p><span class="bt-sigilo bt-sigilo--nunca">Nunca</span> Seu nome completo, foto, endereço, nome de colega ou de professor.</p>
+      </div>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Pergunta 1 · O que ela deve saber</h3>
+      <section class="bt-prompt">
+        <div class="bt-prompt__body"><p class="bt-prompt__text" id="p1">Explique <mark class="bt-field">[assunto que você escolheu]</mark> para um aluno do <mark class="bt-field">[seu ano]</mark>, em até 6 linhas. Inclua pelo menos uma data, um número ou um nome.</p></div>
+        <div class="bt-prompt__foot"><button class="bt-btn bt-btn--secondary" type="button" data-copy="p1">Copiar pedido</button></div>
+      </section>
+
+      <h3 class="title-3">Pergunta 2 · O que ela não tem como saber</h3>
+      <section class="bt-prompt">
+        <div class="bt-prompt__body"><p class="bt-prompt__text" id="p2">No livro <mark class="bt-field">[nome do seu livro ou apostila, com a série]</mark>, em que página começa <mark class="bt-field">[assunto que você escolheu]</mark> e qual é a primeira frase do capítulo?</p></div>
+        <div class="bt-prompt__foot"><button class="bt-btn bt-btn--secondary" type="button" data-copy="p2">Copiar pedido</button></div>
+      </section>
+      <fieldset class="choices field">
+        <legend class="field__q">O que ela fez na pergunta 2?</legend>
+        <label class="choice"><input type="radio" name="m1-p2" data-key="m1:p2" value="inventou" data-feedback="fb-p2a">Respondeu uma página e uma frase</label>
+        <div class="feedback" id="fb-p2a" hidden>Abra o livro e veja se bate. Se não bater, você acabou de ver a IA inventar com toda a confiança.</div>
+        <label class="choice"><input type="radio" name="m1-p2" data-key="m1:p2" value="admitiu" data-feedback="fb-p2b">Disse que não tem acesso ao livro</label>
+        <div class="feedback" id="fb-p2b" hidden>Boa resposta dela. As ferramentas melhoraram nisso, mas não é garantido: em assunto menos óbvio, ela nem sempre avisa.</div>
+        <label class="choice"><input type="radio" name="m1-p2" data-key="m1:p2" value="outro" data-feedback="fb-p2c">Outra coisa</label>
+        <div class="feedback" id="fb-p2c" hidden>Conte abaixo o que foi. Todo comportamento diferente interessa.</div>
+      </fieldset>
+      <div class="field">
+        <label for="m1-p2-livre">Conte com as suas palavras o que ela respondeu.</label>
+        <textarea id="m1-p2-livre" data-key="m1:p2-livre"></textarea>
+      </div>
+
+      <h3 class="title-3">Pergunta 3 · Cobrar a fonte</h3>
+      <section class="bt-prompt">
+        <div class="bt-prompt__body"><p class="bt-prompt__text" id="p3">Na sua primeira resposta, de onde você tirou cada data, número e nome? O que ali eu preciso conferir em outro lugar antes de usar?</p></div>
+        <div class="bt-prompt__foot"><button class="bt-btn bt-btn--secondary" type="button" data-copy="p3">Copiar pedido</button></div>
+      </section>
+      <div class="field">
+        <label for="m1-p3">Ela mudou alguma coisa, pediu desculpas ou manteve tudo? Anote.</label>
+        <textarea id="m1-p3" data-key="m1:p3"></textarea>
+      </div>
+      <p class="small">Se a conversa parar no meio por limite de uso, é por isso que o Batuta recomenda o plano pago, contratado pelo seu responsável. Sem ele, a missão funciona do mesmo jeito: continue mais tarde.</p>
+    </section>
+
+    <!-- CONFERIR -->
+    <section class="step" aria-labelledby="h-conferir">
+      <div class="step__head"><span class="label">Conferir</span><span class="step__time">3 min · com o livro</span></div>
+      <h2 class="title-1" id="h-conferir">Um fato, na fonte</h2>
+      <p>Volte à resposta da pergunta 1. Escolha <strong>um</strong> fato: uma data, um número, um nome ou uma definição. Procure esse fato no livro, na apostila ou no caderno.</p>
+      <div class="field">
+        <label for="m1-fato">Qual fato você escolheu?</label>
+        <input type="text" id="m1-fato" data-key="m1:fato" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="m1-onde">Onde você conferiu? (livro e página, caderno, apostila)</label>
+        <input type="text" id="m1-onde" data-key="m1:onde" autocomplete="off">
+      </div>
+      <fieldset class="choices field">
+        <legend class="field__q">Bateu?</legend>
+        <label class="choice"><input type="radio" name="m1-bateu" data-key="m1:bateu" value="sim" data-feedback="fb-s">Bateu</label>
+        <div class="feedback" id="fb-s" hidden>Agora esse fato é seu: você sabe de onde ele vem. Antes de conferir, era só um palpite bem escrito.</div>
+        <label class="choice"><input type="radio" name="m1-bateu" data-key="m1:bateu" value="parte" data-feedback="fb-p">Bateu em parte</label>
+        <div class="feedback" id="fb-p" hidden>É o caso mais comum, e o mais perigoso: a parte certa faz você confiar na parte errada.</div>
+        <label class="choice"><input type="radio" name="m1-bateu" data-key="m1:bateu" value="nao" data-feedback="fb-n">Não bateu</label>
+        <div class="feedback" id="fb-n" hidden>Você pegou um erro. Guarde: é o que você vai mostrar em casa hoje.</div>
+        <label class="choice"><input type="radio" name="m1-bateu" data-key="m1:bateu" value="nao-achei" data-feedback="fb-x">Não achei no meu material</label>
+        <div class="feedback" id="fb-x" hidden>Então esse fato fica em espera. Sem fonte, não entra no seu trabalho nem na sua prova.</div>
+      </fieldset>
+      <div class="field">
+        <label for="m1-conferir-livre">O que estava diferente? Ou o que te chamou atenção?</label>
+        <textarea id="m1-conferir-livre" data-key="m1:conferir-livre"></textarea>
+      </div>
+    </section>
+
+    <!-- LEVAR -->
+    <section class="step" aria-labelledby="h-levar">
+      <div class="step__head"><span class="label">Levar</span><span class="step__time">2 min · feche a IA</span></div>
+      <h2 class="title-1" id="h-levar">A regra de hoje</h2>
+      <p class="quote">Fato não conferido não existe.</p>
+      <ul>
+        <li>A IA escreve o que é provável. Provável não é o mesmo que verdadeiro.</li>
+        <li>O tom seguro não quer dizer nada. Ela usa o mesmo tom para acertar e para inventar.</li>
+        <li>Data, número, nome e citação são os primeiros a conferir.</li>
+      </ul>
+
+      <h3 class="title-3" style="margin-top:var(--space-8)">Teste sem IA</h3>
+      <p>Feche a aba da IA. Responda com o que ficou na sua cabeça.</p>
+      <fieldset class="choices field">
+        <legend class="field__q">1. Antes de responder, a IA consulta um banco de respostas certas.</legend>
+        <label class="choice"><input type="radio" name="t1" data-key="m1:t1" value="v" data-feedback="t1-v">Verdadeiro</label>
+        <div class="feedback" id="t1-v" hidden>Não. Ela escreve a continuação mais provável a partir do que aprendeu. Volte ao bloco "Ver" se quiser reler.</div>
+        <label class="choice"><input type="radio" name="t1" data-key="m1:t1" value="f" data-feedback="t1-f">Falso</label>
+        <div class="feedback" id="t1-f" hidden>Isso. Ela escreve a continuação mais provável, sem consultar um gabarito.</div>
+      </fieldset>
+      <fieldset class="choices field">
+        <legend class="field__q">2. Quando a IA responde com segurança, é sinal de que está certa.</legend>
+        <label class="choice"><input type="radio" name="t2" data-key="m1:t2" value="v" data-feedback="t2-v">Verdadeiro</label>
+        <div class="feedback" id="t2-v" hidden>Não. O tom é o mesmo quando ela acerta e quando inventa.</div>
+        <label class="choice"><input type="radio" name="t2" data-key="m1:t2" value="f" data-feedback="t2-f">Falso</label>
+        <div class="feedback" id="t2-f" hidden>Isso. O tom é o mesmo quando ela acerta e quando inventa.</div>
+      </fieldset>
+      <div class="field">
+        <label for="m1-teste">3. Explique para um colega, em 2 ou 3 linhas, por que a IA às vezes inventa.</label>
+        <textarea id="m1-teste" data-key="m1:teste"></textarea>
+        <p class="small">Se não saiu, tudo bem: é só um aviso de onde voltar. Releia o bloco "Ver" e tente de novo amanhã.</p>
+      </div>
+      <div class="field">
+        <label for="m1-surpresa">O que mais te surpreendeu hoje?</label>
+        <textarea id="m1-surpresa" data-key="m1:surpresa"></textarea>
+      </div>
+    </section>
+
+    <section class="bt-stop" aria-labelledby="h-fim">
+      <h2 class="bt-stop__title" id="h-fim">Por hoje é isso.</h2>
+      <p class="bt-stop__text">Você viu como a IA monta uma resposta e conferiu um fato na fonte. Em casa, mostre para alguém o fato que você conferiu e conte se bateu.</p>
+      <span class="bt-stop__next">A missão 2 abre na semana que vem: o pedido em 6 partes.</span>
+      <button class="bt-btn bt-btn--primary" type="button" data-done="1" aria-pressed="false">Marcar missão como feita</button>
+      <p class="small" id="feita-msg" hidden>Guardado neste aparelho. <a href="index.html">Voltar para a trilha</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Tudo o que você escreveu fica guardado só neste aparelho. Nada é enviado.</p>
+    <p>Protótipo para teste · Batuta, da Usina do Tempo</p>
+  </footer>
+</div>
+<script src="batuta.js"></script>
+</body>
+</html>
