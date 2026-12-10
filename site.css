@@ -61,3 +61,7 @@ textarea{min-height:112px;resize:vertical}
 .parts{display:grid;gap:var(--space-3);margin-bottom:var(--space-6)}
 .parts .field{margin:0}
 .parts textarea{min-height:72px}
+.table-wrap{overflow-x:auto;margin-bottom:var(--space-4)}
+.table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4}
+.table th,.table td{padding:var(--space-3);border-bottom:2px solid var(--line);text-align:left;vertical-align:top}
+.table th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-muted)}
